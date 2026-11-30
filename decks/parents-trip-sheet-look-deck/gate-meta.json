@@ -1,0 +1,22 @@
+{
+  "category": "ui-phone-mockups",
+  "asset_paths": [
+    "/workspace/parents-trip-sheet-look-deck-1130/mocks/c1a.jpg",
+    "/workspace/parents-trip-sheet-look-deck-1130/mocks/c1b.jpg",
+    "/workspace/parents-trip-sheet-look-deck-1130/mocks/c2a.jpg",
+    "/workspace/parents-trip-sheet-look-deck-1130/mocks/c2b.jpg",
+    "/workspace/parents-trip-sheet-look-deck-1130/mocks/c3a.jpg",
+    "/workspace/parents-trip-sheet-look-deck-1130/mocks/c3b.jpg",
+    "/workspace/parents-trip-sheet-look-deck-1130/mocks/c4a.jpg",
+    "/workspace/parents-trip-sheet-look-deck-1130/mocks/c4b.jpg",
+    "/workspace/parents-trip-sheet-look-deck-1130/mocks/c5a.jpg",
+    "/workspace/parents-trip-sheet-look-deck-1130/mocks/c5b.jpg",
+    "/workspace/parents-trip-sheet-look-deck-1130/mocks/c6a.jpg",
+    "/workspace/parents-trip-sheet-look-deck-1130/mocks/c6b.jpg",
+    "/workspace/parents-trip-sheet-look-deck-1130/mocks/c7a.jpg",
+    "/workspace/parents-trip-sheet-look-deck-1130/mocks/c7b.jpg"
+  ],
+  "ui_screenshots": true,
+  "bleed_mode": "edge-safe",
+  "title": "Parents Trip Sheet Look Deck"
+}

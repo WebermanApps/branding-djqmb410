@@ -2,6 +2,25 @@
  "agent": "branding",
  "decks": [
   {
+   "id": "parents-trip-sheet-look-deck",
+   "name": "Parents Trip Sheet Look Deck",
+   "url": "https://webermanapps.github.io/branding-djqmb410/decks/parents-trip-sheet-look-deck/",
+   "total": 7,
+   "answered": 0,
+   "tag": "Max's Picks",
+   "status": "open",
+   "added": "2026-11-30T12:18:28+07:00",
+   "note": "7 cards. Seven look-only options for the three-page parents’ trip cheat sheet: overall style, section headers, numbered steps, restaurant cards, the top info box, Do Before You Go, and the footer mark. Pinned on Max's Picks, collapsed by default.",
+   "requested_at": "2026-11-30T12:18:28+07:00",
+   "pinned": true,
+   "new": true,
+   "blurb": "7 cards, ready now, with Notes",
+   "agent": "branding",
+   "made": "2026-11-30",
+   "collapsible": true,
+   "collapsed": true
+  },
+  {
    "id": "moats-and-agents-deck",
    "name": "Moats & Agents Deck",
    "url": "https://webermanapps.github.io/branding-djqmb410/decks/moats-and-agents-deck/",
@@ -104,7 +123,7 @@
    "made": "2026-10-29"
   }
  ],
- "updated": "2026-11-20T03:55:42+07:00",
+ "updated": "2026-11-30T12:18:28+07:00",
  "done": [
   {
    "id": "welcome-box-branded-items-deck",
@@ -3485,6 +3504,24 @@
  "queued": [],
  "queued_note": "Held back by the 5-deck cap (pinned + decks <= 5). Requested decks never count toward the cap and never show in the header shelf.",
  "requested": [
+  {
+   "id": "parents-trip-sheet-look-deck",
+   "name": "Parents Trip Sheet Look Deck",
+   "url": "https://webermanapps.github.io/branding-djqmb410/decks/parents-trip-sheet-look-deck/",
+   "total": 7,
+   "answered": 0,
+   "tag": "Max's Picks",
+   "status": "open",
+   "requested_at": "2026-11-30T12:18:28+07:00",
+   "added": "2026-11-30T12:18:28+07:00",
+   "note": "7 cards. Seven look-only options for the three-page parents’ trip cheat sheet: overall style, section headers, numbered steps, restaurant cards, the top info box, Do Before You Go, and the footer mark. Pinned on Max's Picks, collapsed by default.",
+   "collapsible": true,
+   "collapsed": true,
+   "pinned": true,
+   "agent": "branding",
+   "made": "2026-11-30",
+   "blurb": "7 cards, ready now, with Notes"
+  },
   {
    "id": "team-improvement-deck-round-four",
    "name": "Team Improvement Deck",

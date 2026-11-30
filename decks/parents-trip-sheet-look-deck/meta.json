@@ -1,0 +1,31 @@
+{
+  "category": "ui-phone-mockups",
+  "ui_screenshots": true,
+  "bleed_mode": "edge-safe",
+  "asset_paths": [
+    "/workspace/parents-trip-sheet-look-deck-1130/mocks/c1a.jpg",
+    "/workspace/parents-trip-sheet-look-deck-1130/mocks/c1b.jpg",
+    "/workspace/parents-trip-sheet-look-deck-1130/mocks/c2a.jpg",
+    "/workspace/parents-trip-sheet-look-deck-1130/mocks/c2b.jpg",
+    "/workspace/parents-trip-sheet-look-deck-1130/mocks/c3a.jpg",
+    "/workspace/parents-trip-sheet-look-deck-1130/mocks/c3b.jpg",
+    "/workspace/parents-trip-sheet-look-deck-1130/mocks/c4a.jpg",
+    "/workspace/parents-trip-sheet-look-deck-1130/mocks/c4b.jpg",
+    "/workspace/parents-trip-sheet-look-deck-1130/mocks/c5a.jpg",
+    "/workspace/parents-trip-sheet-look-deck-1130/mocks/c5b.jpg",
+    "/workspace/parents-trip-sheet-look-deck-1130/mocks/c6a.jpg",
+    "/workspace/parents-trip-sheet-look-deck-1130/mocks/c6b.jpg",
+    "/workspace/parents-trip-sheet-look-deck-1130/mocks/c7a.jpg",
+    "/workspace/parents-trip-sheet-look-deck-1130/mocks/c7b.jpg"
+  ],
+  "agent": "branding",
+  "submit_agent": "branding",
+  "id": "parents-trip-sheet-look-deck",
+  "title": "Parents Trip Sheet Look Deck",
+  "short": "Parents Trip Sheet Look",
+  "status": "published pagelocked; pinned closed on Max's Picks",
+  "requested": "Machan, Nov 30 2026, through Grok Bot: a look deck for his parents’ trip cheat sheet, a printable and phone-readable 3-page PDF with numbered travel steps. He does not like the current appearance. Short swipe deck named Parents Trip Sheet Look, with a Notes option, light or cream only, and soft shadow over shine. Cover overall style and palette, section header treatment (sections should be clearly distinguished), how the numbered steps look, a separate card style for restaurant recommendations that must not look like the steps, the top info box, the Do Before You Go box, and the footer: “Built by” plus the Machan persimmon mark only, with no word Machan, centered, and the mark on a transparent background with no white box.",
+  "spec": "spec.md",
+  "provenance": "Mockups are local HTML renders of the current cheat-sheet wording, set at 390px wide and 2×, served on 127.0.0.1 with outside traffic blocked and Khand and Hind served from local font files. The current pages at /workspace/trips/parents-lax-1207 were read for content only; no personal contact details were added beyond what is already on the sheet. The Machan mark is the existing transparent RGBA mark (no white box). Frames sit on cream with a soft page shadow, no device bezel. Type is Title Case, with 4.5:1 contrast or better. Dark palettes are not used. Nothing was submitted, paid, or sent.",
+  "browser_qa": "Local unlocked QA at 390x844 and 1280x900, fonts served locally, outside traffic blocked. Cover, all 7 cards, Notes and Machan Decides present, taps 46px or larger. Never opened Send or clicked Finish. Options are visually distinct (10–28% pixel diff). Dark palettes are not used."
+}

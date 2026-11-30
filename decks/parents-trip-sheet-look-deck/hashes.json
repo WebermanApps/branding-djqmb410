@@ -1,0 +1,72 @@
+{
+  "c1": {
+    "A": {
+      "label": "Soft Shadow On Warm Cream",
+      "sha12": "bd9f25a3e7d4"
+    },
+    "B": {
+      "label": "Quiet Hairline On Paper White",
+      "sha12": "a2c1072b33a1"
+    }
+  },
+  "c2": {
+    "A": {
+      "label": "Tinted Band With Icon",
+      "sha12": "aacccfdcff2d"
+    },
+    "B": {
+      "label": "Bold Label With A Rule",
+      "sha12": "feddc8cdd690"
+    }
+  },
+  "c3": {
+    "A": {
+      "label": "Filled Circles",
+      "sha12": "1b82e5043742"
+    },
+    "B": {
+      "label": "Outlined Pills With A Rule",
+      "sha12": "73db9dcf7384"
+    }
+  },
+  "c4": {
+    "A": {
+      "label": "Cuisine Chip And Map Pin",
+      "sha12": "32e62d6fdb8c"
+    },
+    "B": {
+      "label": "Two-Column Tiles",
+      "sha12": "12505df3d97c"
+    }
+  },
+  "c5": {
+    "A": {
+      "label": "Two-Column Soft Box",
+      "sha12": "785fde87fe5f"
+    },
+    "B": {
+      "label": "Stacked Day Strips",
+      "sha12": "672baa87d2ba"
+    }
+  },
+  "c6": {
+    "A": {
+      "label": "Numbered List In A Soft Box",
+      "sha12": "34a758923e15"
+    },
+    "B": {
+      "label": "Open Checklist",
+      "sha12": "2dc81b636e13"
+    }
+  },
+  "c7": {
+    "A": {
+      "label": "Compact Mark",
+      "sha12": "116e6b83d8b0"
+    },
+    "B": {
+      "label": "Comfortable Mark",
+      "sha12": "82a412dfa049"
+    }
+  }
+}
