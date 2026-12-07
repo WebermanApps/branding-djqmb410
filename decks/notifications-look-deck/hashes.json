@@ -1,0 +1,192 @@
+{
+  "c1": {
+    "A": {
+      "label": "Flat Rows With Hairlines",
+      "sha12": "518542fcf346"
+    },
+    "B": {
+      "label": "Separate Soft Cards",
+      "sha12": "c4b7e2dffb5c"
+    }
+  },
+  "c2": {
+    "A": {
+      "label": "Soft Tinted Circle",
+      "sha12": "ebb4ce97a9e0"
+    },
+    "B": {
+      "label": "Bare Symbol",
+      "sha12": "06664cbd7bab"
+    }
+  },
+  "c3": {
+    "A": {
+      "label": "Tinted Rounded Square",
+      "sha12": "aa178e63276e"
+    },
+    "B": {
+      "label": "Outlined Circle",
+      "sha12": "6f9601d640ce"
+    }
+  },
+  "c4": {
+    "A": {
+      "label": "No Chevrons",
+      "sha12": "180e134714c9"
+    },
+    "B": {
+      "label": "Subtle Chevron Where It Opens",
+      "sha12": "a054e09a06f1"
+    }
+  },
+  "c5": {
+    "A": {
+      "label": "Dot On The Icon",
+      "sha12": "e903872760b7"
+    },
+    "B": {
+      "label": "Left Accent Bar",
+      "sha12": "e345000c4258"
+    }
+  },
+  "c6": {
+    "A": {
+      "label": "Faint Tinted Row",
+      "sha12": "b00f033e1613"
+    },
+    "B": {
+      "label": "Bold Title Only",
+      "sha12": "b237793910a2"
+    }
+  },
+  "c7": {
+    "A": {
+      "label": "Relative Time",
+      "sha12": "b3dcf76b7334"
+    },
+    "B": {
+      "label": "Date And Time",
+      "sha12": "948ec7873915"
+    }
+  },
+  "c8": {
+    "A": {
+      "label": "Top Right Of The Row",
+      "sha12": "a19ddfc2dfb0"
+    },
+    "B": {
+      "label": "Under The Preview, With The Kind",
+      "sha12": "e640c77a28a8"
+    }
+  },
+  "c9": {
+    "A": {
+      "label": "Yesterday And Earlier",
+      "sha12": "59ef1a96acb2"
+    },
+    "B": {
+      "label": "This Week, This Month, Older",
+      "sha12": "b0529ecf6e5a"
+    }
+  },
+  "c10": {
+    "A": {
+      "label": "One Line With Ellipsis",
+      "sha12": "cb07acc8354d"
+    },
+    "B": {
+      "label": "Full Two Lines",
+      "sha12": "1b136f6d6138"
+    }
+  },
+  "c11": {
+    "A": {
+      "label": "Roomy",
+      "sha12": "55f68235c4c8"
+    },
+    "B": {
+      "label": "Compact",
+      "sha12": "35c07eb9f490"
+    }
+  },
+  "c12": {
+    "A": {
+      "label": "Text Link Beside The Title",
+      "sha12": "deac5c63b469"
+    },
+    "B": {
+      "label": "New Count Pill And Button",
+      "sha12": "e94a95d74879"
+    }
+  },
+  "c13": {
+    "A": {
+      "label": "Filter Chips",
+      "sha12": "6c1bfcc5ecce"
+    },
+    "B": {
+      "label": "All Or Unread Toggle",
+      "sha12": "8f7ee1d1c40b"
+    }
+  },
+  "c14": {
+    "A": {
+      "label": "Settings Row At The Bottom",
+      "sha12": "50d7797f327b"
+    },
+    "B": {
+      "label": "Gear On The Title Line",
+      "sha12": "47a4daef0318"
+    }
+  },
+  "c15": {
+    "A": {
+      "label": "Opens In Place",
+      "sha12": "aeff44b03915"
+    },
+    "B": {
+      "label": "Opens A Sheet",
+      "sha12": "35d00c390490"
+    }
+  },
+  "c16": {
+    "A": {
+      "label": "Swipe Left To Clear",
+      "sha12": "4fc23fd83dd7"
+    },
+    "B": {
+      "label": "Swipe Both Ways",
+      "sha12": "7820ebf5609a"
+    }
+  },
+  "c17": {
+    "A": {
+      "label": "Bell And All Caught Up",
+      "sha12": "349e6c7a0e86"
+    },
+    "B": {
+      "label": "Caught Up Above Past Notifications",
+      "sha12": "a92727d9fd78"
+    }
+  },
+  "c18": {
+    "A": {
+      "label": "Quiet List",
+      "sha12": "5c671a8bf253"
+    },
+    "B": {
+      "label": "Soft Card Inbox",
+      "sha12": "bf2ef22a7995"
+    }
+  },
+  "c19": {
+    "A": {
+      "label": "Calm Inbox With Chips",
+      "sha12": "38d65730eaf8"
+    },
+    "B": {
+      "label": "Soft Block With Toggle",
+      "sha12": "9ad61d79eeda"
+    }
+  }
+}

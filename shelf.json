@@ -2,6 +2,25 @@
  "agent": "branding",
  "decks": [
   {
+   "id": "notifications-look-deck",
+   "name": "Notifications Look Deck",
+   "url": "https://webermanapps.github.io/branding-djqmb410/decks/notifications-look-deck/",
+   "total": 19,
+   "answered": 0,
+   "tag": "Max's Picks",
+   "status": "open",
+   "added": "2026-12-07T10:54:25+07:00",
+   "note": "19 cards. Look options for the app Notifications page, so it reads like a notification list and not a menu: row style, icons, chevrons, unread marks, timestamps, groups, previews, density, header, filters, settings, tap to open, swipe, empty state, and two whole-page sets. Pinned on Max's Picks, collapsed by default.",
+   "requested_at": "2026-12-07T10:54:25+07:00",
+   "pinned": true,
+   "new": true,
+   "blurb": "19 cards, ready now, with Notes",
+   "agent": "branding",
+   "made": "2026-12-07",
+   "collapsible": true,
+   "collapsed": true
+  },
+  {
    "id": "icon-finish-deck",
    "name": "Icon Finish Deck",
    "url": "https://webermanapps.github.io/branding-djqmb410/decks/icon-finish-deck/",
@@ -123,7 +142,7 @@
    "made": "2026-10-29"
   }
  ],
- "updated": "2026-12-07T10:49:03+07:00",
+ "updated": "2026-12-07T10:54:25+07:00",
  "done": [
   {
    "id": "welcome-box-branded-items-deck",
@@ -3504,6 +3523,24 @@
  "queued": [],
  "queued_note": "Held back by the 5-deck cap (pinned + decks <= 5). Requested decks never count toward the cap and never show in the header shelf.",
  "requested": [
+  {
+   "id": "notifications-look-deck",
+   "name": "Notifications Look Deck",
+   "url": "https://webermanapps.github.io/branding-djqmb410/decks/notifications-look-deck/",
+   "total": 19,
+   "answered": 0,
+   "tag": "Max's Picks",
+   "status": "open",
+   "requested_at": "2026-12-07T10:54:25+07:00",
+   "added": "2026-12-07T10:54:25+07:00",
+   "note": "19 cards. Look options for the app Notifications page, so it reads like a notification list and not a menu: row style, icons, chevrons, unread marks, timestamps, groups, previews, density, header, filters, settings, tap to open, swipe, empty state, and two whole-page sets. Pinned on Max's Picks, collapsed by default.",
+   "collapsible": true,
+   "collapsed": true,
+   "pinned": true,
+   "agent": "branding",
+   "made": "2026-12-07",
+   "blurb": "19 cards, ready now, with Notes"
+  },
   {
    "id": "icon-finish-deck",
    "name": "Icon Finish Deck",
