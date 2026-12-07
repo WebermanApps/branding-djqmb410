@@ -2,6 +2,25 @@
  "agent": "branding",
  "decks": [
   {
+   "id": "visit-scheduled-look-deck",
+   "name": "Visit Scheduled Look Deck",
+   "url": "https://webermanapps.github.io/branding-djqmb410/decks/visit-scheduled-look-deck/",
+   "total": 15,
+   "answered": 0,
+   "tag": "Max's Picks",
+   "status": "open",
+   "added": "2026-12-07T11:00:40+07:00",
+   "note": "15 cards. Options for how the Home screen's top visit box signals Scheduled without the green fill: surface, outline color and weight, accent bar, soft wash, status pill, check badge, date chip, icon, shadow, motion clips, text-only, plus three full-screen pairs. Pinned on Max's Picks, collapsed by default.",
+   "requested_at": "2026-12-07T11:00:40+07:00",
+   "pinned": true,
+   "new": true,
+   "blurb": "15 cards, ready now, with Notes",
+   "agent": "branding",
+   "made": "2026-12-07",
+   "collapsible": true,
+   "collapsed": true
+  },
+  {
    "id": "notifications-look-deck",
    "name": "Notifications Look Deck",
    "url": "https://webermanapps.github.io/branding-djqmb410/decks/notifications-look-deck/",
@@ -142,7 +161,7 @@
    "made": "2026-10-29"
   }
  ],
- "updated": "2026-12-07T10:54:25+07:00",
+ "updated": "2026-12-07T11:00:40+07:00",
  "done": [
   {
    "id": "welcome-box-branded-items-deck",
@@ -3523,6 +3542,24 @@
  "queued": [],
  "queued_note": "Held back by the 5-deck cap (pinned + decks <= 5). Requested decks never count toward the cap and never show in the header shelf.",
  "requested": [
+  {
+   "id": "visit-scheduled-look-deck",
+   "name": "Visit Scheduled Look Deck",
+   "url": "https://webermanapps.github.io/branding-djqmb410/decks/visit-scheduled-look-deck/",
+   "total": 15,
+   "answered": 0,
+   "tag": "Max's Picks",
+   "status": "open",
+   "requested_at": "2026-12-07T11:00:40+07:00",
+   "added": "2026-12-07T11:00:40+07:00",
+   "note": "15 cards. Options for how the Home screen's top visit box signals Scheduled without the green fill: surface, outline color and weight, accent bar, soft wash, status pill, check badge, date chip, icon, shadow, motion clips, text-only, plus three full-screen pairs. Pinned on Max's Picks, collapsed by default.",
+   "collapsible": true,
+   "collapsed": true,
+   "pinned": true,
+   "agent": "branding",
+   "made": "2026-12-07",
+   "blurb": "15 cards, ready now, with Notes"
+  },
   {
    "id": "notifications-look-deck",
    "name": "Notifications Look Deck",

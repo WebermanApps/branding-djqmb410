@@ -1,0 +1,152 @@
+{
+  "c1": {
+    "A": {
+      "label": "Settle To Cream",
+      "sha12": "352c7563086e"
+    },
+    "B": {
+      "label": "Stay Terracotta",
+      "sha12": "2df9983227e9"
+    }
+  },
+  "c2": {
+    "A": {
+      "label": "Terracotta Outline",
+      "sha12": "2acbd13ce3be"
+    },
+    "B": {
+      "label": "Lagoon Outline",
+      "sha12": "90d8b210a6c6"
+    }
+  },
+  "c3": {
+    "A": {
+      "label": "Ink Hairline",
+      "sha12": "4b516c15e756"
+    },
+    "B": {
+      "label": "Firm Terracotta Line",
+      "sha12": "654f03405adb"
+    }
+  },
+  "c4": {
+    "A": {
+      "label": "Short Terracotta Bar",
+      "sha12": "8cf5a1d20be8"
+    },
+    "B": {
+      "label": "Full-Edge Lagoon Bar",
+      "sha12": "9d89adf4f889"
+    }
+  },
+  "c5": {
+    "A": {
+      "label": "Terracotta Wash",
+      "sha12": "ac7bbb02054d"
+    },
+    "B": {
+      "label": "Lagoon Wash",
+      "sha12": "b67c3cf2c2fc"
+    }
+  },
+  "c6": {
+    "A": {
+      "label": "Outlined Pill",
+      "sha12": "bbe148c9bc75"
+    },
+    "B": {
+      "label": "Tinted Pill",
+      "sha12": "68515b5bda81"
+    }
+  },
+  "c7": {
+    "A": {
+      "label": "Corner Check Badge",
+      "sha12": "b94296d6f735"
+    },
+    "B": {
+      "label": "Check On The Date Chip",
+      "sha12": "a1bc1700f18b"
+    }
+  },
+  "c8": {
+    "A": {
+      "label": "Outlined Date Chip",
+      "sha12": "8c8ec6d8b2c8"
+    },
+    "B": {
+      "label": "Date And Time Pill",
+      "sha12": "1a5c31606520"
+    }
+  },
+  "c9": {
+    "A": {
+      "label": "Circle Check In The Pill",
+      "sha12": "65b4558fd181"
+    },
+    "B": {
+      "label": "Calendar Check Beside The Title",
+      "sha12": "f57f567a7963"
+    }
+  },
+  "c10": {
+    "A": {
+      "label": "Soft Terracotta Lift",
+      "sha12": "80dc69ce8d6a"
+    },
+    "B": {
+      "label": "Pressed In",
+      "sha12": "1bbf621625ba"
+    }
+  },
+  "c11": {
+    "A": {
+      "label": "Border Draws In",
+      "sha12": "5a99d95a6090"
+    },
+    "B": {
+      "label": "Soft Crossfade",
+      "sha12": "6e2577a6563a"
+    }
+  },
+  "c12": {
+    "A": {
+      "label": "Status In The Subline",
+      "sha12": "2e9b49d070be"
+    },
+    "B": {
+      "label": "Visit Scheduled As The Title",
+      "sha12": "43375d8eb395"
+    }
+  },
+  "c13": {
+    "A": {
+      "label": "Quiet Terracotta",
+      "sha12": "1d9198dd3b98"
+    },
+    "B": {
+      "label": "Lagoon Calm",
+      "sha12": "704567f5fc14"
+    }
+  },
+  "c14": {
+    "A": {
+      "label": "Edge, Wash And Date Check",
+      "sha12": "a264c6f8dc87"
+    },
+    "B": {
+      "label": "Ink Hairline With Corner Check",
+      "sha12": "87f4a16381ea"
+    }
+  },
+  "c15": {
+    "A": {
+      "label": "Pressed Calm With Calendar Tile",
+      "sha12": "7d15f72f3068"
+    },
+    "B": {
+      "label": "Lagoon Ring And Edge",
+      "sha12": "e27646d57eba"
+    }
+  }
+}
