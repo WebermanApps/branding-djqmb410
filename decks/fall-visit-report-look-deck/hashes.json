@@ -1,0 +1,212 @@
+{
+  "c1": {
+    "A": {
+      "label": "No Photo, Just The Title",
+      "sha12": "4c84adb08b86"
+    },
+    "B": {
+      "label": "Home Photo Banner",
+      "sha12": "4ae44169a562"
+    }
+  },
+  "c2": {
+    "A": {
+      "label": "Back, Share And X",
+      "sha12": "896270446256"
+    },
+    "B": {
+      "label": "Back And X, Share Row Below",
+      "sha12": "017a6a8bae46"
+    }
+  },
+  "c3": {
+    "A": {
+      "label": "Notes Card With Her Photo",
+      "sha12": "dad56871b284"
+    },
+    "B": {
+      "label": "Quoted With A Terracotta Bar",
+      "sha12": "fe61c7523653"
+    }
+  },
+  "c4": {
+    "A": {
+      "label": "Written Line Only",
+      "sha12": "0db60f617e3a"
+    },
+    "B": {
+      "label": "Three Counts Only",
+      "sha12": "cdf833d2c798"
+    }
+  },
+  "c5": {
+    "A": {
+      "label": "Line And Count Chips",
+      "sha12": "6ca324873853"
+    },
+    "B": {
+      "label": "Line And A Proportion Bar",
+      "sha12": "565d7b9948cf"
+    }
+  },
+  "c6": {
+    "A": {
+      "label": "By System",
+      "sha12": "4044a6d233d1"
+    },
+    "B": {
+      "label": "By Status",
+      "sha12": "9de50e4c7eff"
+    }
+  },
+  "c7": {
+    "A": {
+      "label": "By Room",
+      "sha12": "b0e885505d00"
+    },
+    "B": {
+      "label": "System Groups With Icons",
+      "sha12": "cd7a5d1242e0"
+    }
+  },
+  "c8": {
+    "A": {
+      "label": "Quiet List In One Block",
+      "sha12": "c4d90e940e8f"
+    },
+    "B": {
+      "label": "Soft Cards",
+      "sha12": "237ab0f8239f"
+    }
+  },
+  "c9": {
+    "A": {
+      "label": "Dot And Label",
+      "sha12": "71420862af17"
+    },
+    "B": {
+      "label": "Soft Pill",
+      "sha12": "73238363eca1"
+    }
+  },
+  "c10": {
+    "A": {
+      "label": "Round Icon At The Left",
+      "sha12": "bce6b4529c67"
+    },
+    "B": {
+      "label": "Colored Left Bar",
+      "sha12": "06a223755130"
+    }
+  },
+  "c11": {
+    "A": {
+      "label": "A Clean Tint",
+      "sha12": "407d0014b6b7"
+    },
+    "B": {
+      "label": "B Neutral Glyph",
+      "sha12": "6695da4461c6"
+    }
+  },
+  "c12": {
+    "A": {
+      "label": "Thumbnail Under The Note",
+      "sha12": "8e55a1a9f2da"
+    },
+    "B": {
+      "label": "One Photo Chip And A Strip",
+      "sha12": "722c2f15112a"
+    }
+  },
+  "c13": {
+    "A": {
+      "label": "Full Screen, Light",
+      "sha12": "7078d456cda5"
+    },
+    "B": {
+      "label": "Sheet Over The Report",
+      "sha12": "b1c3cc7e83dc"
+    }
+  },
+  "c14": {
+    "A": {
+      "label": "Dotted Underline, Opens Inline",
+      "sha12": "f231ddfecdc9"
+    },
+    "B": {
+      "label": "Soft Chip, Opens A Sheet",
+      "sha12": "592611fba931"
+    }
+  },
+  "c15": {
+    "A": {
+      "label": "Brand-Colored Bars",
+      "sha12": "68a2b2205725"
+    },
+    "B": {
+      "label": "Simple Table With Pills",
+      "sha12": "e3f598b7fb54"
+    }
+  },
+  "c16": {
+    "A": {
+      "label": "Section Accordions",
+      "sha12": "e0fff5b464a5"
+    },
+    "B": {
+      "label": "Rows That Open",
+      "sha12": "fa89f8064e1f"
+    }
+  },
+  "c17": {
+    "A": {
+      "label": "A What’s Next Block",
+      "sha12": "78a5c2ff3442"
+    },
+    "B": {
+      "label": "Sticky Bar With A Count",
+      "sha12": "842f838b16e0"
+    }
+  },
+  "c18": {
+    "A": {
+      "label": "Floating At The Bottom",
+      "sha12": "60696ab42a08"
+    },
+    "B": {
+      "label": "At The End Of The Report",
+      "sha12": "b12ffcab41a2"
+    }
+  },
+  "c19": {
+    "A": {
+      "label": "Quiet Ledger",
+      "sha12": "1a1e41c3e0e2"
+    },
+    "B": {
+      "label": "Soft Cards By System",
+      "sha12": "cd55c5183be3"
+    }
+  },
+  "c20": {
+    "A": {
+      "label": "Photo Led",
+      "sha12": "e5dbdbf3c681"
+    },
+    "B": {
+      "label": "Checklist Report",
+      "sha12": "8dc0c684fb7a"
+    }
+  },
+  "c21": {
+    "A": {
+      "label": "Tabs Kept, Softer",
+      "sha12": "c1f8ea6931f6"
+    },
+    "B": {
+      "label": "Status First, Photos Inline",
+      "sha12": "67461b5deb1c"
+    }
+  }
+}
