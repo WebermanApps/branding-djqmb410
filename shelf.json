@@ -2,6 +2,25 @@
  "agent": "branding",
  "decks": [
   {
+   "id": "winter-visit-extras-look-deck",
+   "name": "Winter Visit Extras Look Deck",
+   "url": "https://webermanapps.github.io/branding-djqmb410/decks/winter-visit-extras-look-deck/",
+   "total": 17,
+   "answered": 0,
+   "tag": "Max's Picks",
+   "status": "open",
+   "added": "2026-12-07T14:12:54+07:00",
+   "note": "17 cards. A variation, Branding only: look options for the Extras page that opens from See All under Add To Your Winter Visit. Header and close, title and intro line, grouping, row style, icon treatment (round-two Clean Tint and Neutral Glyph), price, description, add control, selected state in lagoon, picked highlight, running total, quote items, added and empty states, tap a row, and three full-page pairs. Pinned on Max's Picks, collapsed by default.",
+   "requested_at": "2026-12-07T14:12:54+07:00",
+   "pinned": true,
+   "new": true,
+   "blurb": "17 cards, ready now, with Notes",
+   "agent": "branding",
+   "made": "2026-12-07",
+   "collapsible": true,
+   "collapsed": true
+  },
+  {
    "id": "fall-visit-report-look-deck",
    "name": "Fall Visit Report Look Deck",
    "url": "https://webermanapps.github.io/branding-djqmb410/decks/fall-visit-report-look-deck/",
@@ -123,7 +142,7 @@
    "made": "2026-10-29"
   }
  ],
- "updated": "2026-12-07T14:09:00+07:00",
+ "updated": "2026-12-07T14:12:54+07:00",
  "done": [
   {
    "id": "welcome-box-branded-items-deck",
@@ -3546,6 +3565,24 @@
  "queued": [],
  "queued_note": "Held back by the 5-deck cap (pinned + decks <= 5). Requested decks never count toward the cap and never show in the header shelf.",
  "requested": [
+  {
+   "id": "winter-visit-extras-look-deck",
+   "name": "Winter Visit Extras Look Deck",
+   "url": "https://webermanapps.github.io/branding-djqmb410/decks/winter-visit-extras-look-deck/",
+   "total": 17,
+   "answered": 0,
+   "tag": "Max's Picks",
+   "status": "open",
+   "requested_at": "2026-12-07T14:12:54+07:00",
+   "added": "2026-12-07T14:12:54+07:00",
+   "note": "17 cards. A variation, Branding only: look options for the Extras page that opens from See All under Add To Your Winter Visit. Header and close, title and intro line, grouping, row style, icon treatment (round-two Clean Tint and Neutral Glyph), price, description, add control, selected state in lagoon, picked highlight, running total, quote items, added and empty states, tap a row, and three full-page pairs. Pinned on Max's Picks, collapsed by default.",
+   "collapsible": true,
+   "collapsed": true,
+   "pinned": true,
+   "agent": "branding",
+   "made": "2026-12-07",
+   "blurb": "17 cards, ready now, with Notes"
+  },
   {
    "id": "fall-visit-report-look-deck",
    "name": "Fall Visit Report Look Deck",

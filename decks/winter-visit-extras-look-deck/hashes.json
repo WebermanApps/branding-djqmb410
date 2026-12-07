@@ -1,0 +1,172 @@
+{
+  "c1": {
+    "A": {
+      "label": "Back And X",
+      "sha12": "030a8dca4089"
+    },
+    "B": {
+      "label": "Centered Title Bar",
+      "sha12": "05e8943be50b"
+    }
+  },
+  "c2": {
+    "A": {
+      "label": "Add To Your Winter Visit",
+      "sha12": "2b0227c470b9"
+    },
+    "B": {
+      "label": "Extras With The Dates",
+      "sha12": "560fea1b6b49"
+    }
+  },
+  "c3": {
+    "A": {
+      "label": "Category Headers",
+      "sha12": "2836fe7fc7ea"
+    },
+    "B": {
+      "label": "One Quiet List",
+      "sha12": "0f8994404607"
+    }
+  },
+  "c4": {
+    "A": {
+      "label": "Quiet List",
+      "sha12": "bd360b691e34"
+    },
+    "B": {
+      "label": "Soft Cards",
+      "sha12": "efa3797b432c"
+    }
+  },
+  "c5": {
+    "A": {
+      "label": "Clean Tint",
+      "sha12": "9f3e428ac8da"
+    },
+    "B": {
+      "label": "Neutral Glyph",
+      "sha12": "61daf62ae1bc"
+    }
+  },
+  "c6": {
+    "A": {
+      "label": "Price Under The Name",
+      "sha12": "bcd8ff33da96"
+    },
+    "B": {
+      "label": "Price At The Right",
+      "sha12": "9388a8eaf1d3"
+    }
+  },
+  "c7": {
+    "A": {
+      "label": "Full Description",
+      "sha12": "8af900ef6fca"
+    },
+    "B": {
+      "label": "One Line",
+      "sha12": "512882e8e96e"
+    }
+  },
+  "c8": {
+    "A": {
+      "label": "Round +",
+      "sha12": "314037017cf1"
+    },
+    "B": {
+      "label": "Toggle Switch",
+      "sha12": "1c1aa2f8348a"
+    }
+  },
+  "c9": {
+    "A": {
+      "label": "Lagoon Ring And Check",
+      "sha12": "0fcbabf9f1fc"
+    },
+    "B": {
+      "label": "Tinted Row And Label",
+      "sha12": "476066df0d5e"
+    }
+  },
+  "c10": {
+    "A": {
+      "label": "Top, No Repeats",
+      "sha12": "f30c3e2e111b"
+    },
+    "B": {
+      "label": "Tagged In One List",
+      "sha12": "eb3e415cb738"
+    }
+  },
+  "c11": {
+    "A": {
+      "label": "Bottom Bar",
+      "sha12": "709691b14aa5"
+    },
+    "B": {
+      "label": "Summary At The Top",
+      "sha12": "83ba7716662c"
+    }
+  },
+  "c12": {
+    "A": {
+      "label": "Starting At And Get A Quote",
+      "sha12": "fef78d386628"
+    },
+    "B": {
+      "label": "Quote First Tag",
+      "sha12": "6a59d5ad2d8e"
+    }
+  },
+  "c13": {
+    "A": {
+      "label": "Stays In Place",
+      "sha12": "2149c6728a93"
+    },
+    "B": {
+      "label": "Moves To An Added Group",
+      "sha12": "180e2db9d21f"
+    }
+  },
+  "c14": {
+    "A": {
+      "label": "Opens In Place",
+      "sha12": "b1057c8852b7"
+    },
+    "B": {
+      "label": "Opens A Sheet",
+      "sha12": "8d30705203f9"
+    }
+  },
+  "c15": {
+    "A": {
+      "label": "Quiet List With Round +",
+      "sha12": "d9bf8ab4f5e7"
+    },
+    "B": {
+      "label": "Quiet List With Toggle",
+      "sha12": "9461ad19a328"
+    }
+  },
+  "c16": {
+    "A": {
+      "label": "Soft Cards With Chips",
+      "sha12": "a898272a28e0"
+    },
+    "B": {
+      "label": "Tiles, Closest To Today",
+      "sha12": "a816b7ba344e"
+    }
+  },
+  "c17": {
+    "A": {
+      "label": "Shortest",
+      "sha12": "b36a88406681"
+    },
+    "B": {
+      "label": "Fullest",
+      "sha12": "ab167a0b939f"
+    }
+  }
+}
