@@ -1,0 +1,162 @@
+{
+  "c1": {
+    "A": {
+      "label": "Outline Only",
+      "sha12": "d978b18561f5"
+    },
+    "B": {
+      "label": "Wash, Lift And Checks",
+      "sha12": "577bbac119f6"
+    }
+  },
+  "c2": {
+    "A": {
+      "label": "All Lagoon",
+      "sha12": "3240d1582177"
+    },
+    "B": {
+      "label": "All Terracotta",
+      "sha12": "49b42b7e5249"
+    }
+  },
+  "c3": {
+    "A": {
+      "label": "All Ink",
+      "sha12": "3834bf54bafc"
+    },
+    "B": {
+      "label": "Ink With One Terracotta Check",
+      "sha12": "51885b5b72d0"
+    }
+  },
+  "c4": {
+    "A": {
+      "label": "Cream Inner Line",
+      "sha12": "4ff838329b48"
+    },
+    "B": {
+      "label": "Solid Cream Label",
+      "sha12": "83c9c2af103a"
+    }
+  },
+  "c5": {
+    "A": {
+      "label": "Terracotta Top Band",
+      "sha12": "58fbff94a185"
+    },
+    "B": {
+      "label": "Corner Ribbon",
+      "sha12": "ae09fb4b9d80"
+    }
+  },
+  "c6": {
+    "A": {
+      "label": "Hairline 1px",
+      "sha12": "887d520ad512"
+    },
+    "B": {
+      "label": "Firm 2px",
+      "sha12": "6a560db9d8ad"
+    }
+  },
+  "c7": {
+    "A": {
+      "label": "Outlined Label",
+      "sha12": "78eeb799c355"
+    },
+    "B": {
+      "label": "Tinted Label",
+      "sha12": "e1386d1a7dfb"
+    }
+  },
+  "c8": {
+    "A": {
+      "label": "Small Solid Label",
+      "sha12": "ba22be03b694"
+    },
+    "B": {
+      "label": "Text And Check",
+      "sha12": "7a907633f0b4"
+    }
+  },
+  "c9": {
+    "A": {
+      "label": "Date Chip With Check",
+      "sha12": "22f7a8d822e0"
+    },
+    "B": {
+      "label": "Check On The Date Line",
+      "sha12": "54e2358d9f2d"
+    }
+  },
+  "c10": {
+    "A": {
+      "label": "Big Date Block",
+      "sha12": "1387339c2c4c"
+    },
+    "B": {
+      "label": "Small Outlined Date",
+      "sha12": "2bfa7c226e72"
+    }
+  },
+  "c11": {
+    "A": {
+      "label": "Check In The Label",
+      "sha12": "3442a0917cc7"
+    },
+    "B": {
+      "label": "Check After The Title",
+      "sha12": "8540aab5f975"
+    }
+  },
+  "c12": {
+    "A": {
+      "label": "No Shadow",
+      "sha12": "44ac913a759b"
+    },
+    "B": {
+      "label": "Whisper Shadow",
+      "sha12": "4bc127e54a18"
+    }
+  },
+  "c13": {
+    "A": {
+      "label": "Border Draws In",
+      "sha12": "a978ec4e343a"
+    },
+    "B": {
+      "label": "Soft Pulse",
+      "sha12": "8f6340967091"
+    }
+  },
+  "c14": {
+    "A": {
+      "label": "Instant Switch",
+      "sha12": "b70aff7d7cad"
+    },
+    "B": {
+      "label": "Slow Fade",
+      "sha12": "0b757dc34d0f"
+    }
+  },
+  "c15": {
+    "A": {
+      "label": "Quiet Cream",
+      "sha12": "02b26734a568"
+    },
+    "B": {
+      "label": "Terracotta Kept",
+      "sha12": "b50e98761761"
+    }
+  },
+  "c16": {
+    "A": {
+      "label": "Lagoon Single",
+      "sha12": "5f973695d37b"
+    },
+    "B": {
+      "label": "Ink Minimal",
+      "sha12": "46b5329942a5"
+    }
+  }
+}
