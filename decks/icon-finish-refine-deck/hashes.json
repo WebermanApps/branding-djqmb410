@@ -1,0 +1,182 @@
+{
+  "c1": {
+    "A": {
+      "label": "No Echo",
+      "sha12": "a734c6a1efec"
+    },
+    "B": {
+      "label": "No Highlight",
+      "sha12": "7c314e090c91"
+    }
+  },
+  "c2": {
+    "A": {
+      "label": "Tinted Hairline Only",
+      "sha12": "4549e16c5c3e"
+    },
+    "B": {
+      "label": "White Rim Only",
+      "sha12": "fdff0f223ece"
+    }
+  },
+  "c3": {
+    "A": {
+      "label": "Flat Tint, Whisper Shadow",
+      "sha12": "ee8786aaa546"
+    },
+    "B": {
+      "label": "Flat Tint, Lifted Shadow",
+      "sha12": "5b40cb27aae2"
+    }
+  },
+  "c4": {
+    "A": {
+      "label": "Ten Percent",
+      "sha12": "62c2eab6e5fa"
+    },
+    "B": {
+      "label": "Eighteen Percent",
+      "sha12": "f1dbd3d9634e"
+    }
+  },
+  "c5": {
+    "A": {
+      "label": "Twenty-Two Percent",
+      "sha12": "6607a9688a8d"
+    },
+    "B": {
+      "label": "Twenty-Eight Percent",
+      "sha12": "fbdd4c156b29"
+    }
+  },
+  "c6": {
+    "A": {
+      "label": "Full Color",
+      "sha12": "546eb6484c2e"
+    },
+    "B": {
+      "label": "Deeper Shade",
+      "sha12": "2a33ae477d7c"
+    }
+  },
+  "c7": {
+    "A": {
+      "label": "Flat Tint",
+      "sha12": "89f353cac07f"
+    },
+    "B": {
+      "label": "Subtle Radial",
+      "sha12": "b9f5502dfa9d"
+    }
+  },
+  "c8": {
+    "A": {
+      "label": "No Edge",
+      "sha12": "c8ecd0aa58ae"
+    },
+    "B": {
+      "label": "Soft Inner Shadow Edge",
+      "sha12": "3702bba99af8"
+    }
+  },
+  "c9": {
+    "A": {
+      "label": "No Shadow",
+      "sha12": "00a0dc5ac9a6"
+    },
+    "B": {
+      "label": "Whisper Shadow",
+      "sha12": "b715db77e5c2"
+    }
+  },
+  "c10": {
+    "A": {
+      "label": "A Little Smaller",
+      "sha12": "b82c4d72d1e8"
+    },
+    "B": {
+      "label": "Roomy",
+      "sha12": "65634b912f0a"
+    }
+  },
+  "c11": {
+    "A": {
+      "label": "Neutral Cream Circle",
+      "sha12": "92abfbfebade"
+    },
+    "B": {
+      "label": "Tinted Circle",
+      "sha12": "e92743487d9b"
+    }
+  },
+  "c12": {
+    "A": {
+      "label": "Site Colors, Softened",
+      "sha12": "3932ff2f6620"
+    },
+    "B": {
+      "label": "Narrow Brand Palette",
+      "sha12": "47dbdb9d15ae"
+    }
+  },
+  "c13": {
+    "A": {
+      "label": "Clay",
+      "sha12": "cbb5db83a39b"
+    },
+    "B": {
+      "label": "Ink",
+      "sha12": "10225ae58e50"
+    }
+  },
+  "c14": {
+    "A": {
+      "label": "Soft Solid, Eighty Percent",
+      "sha12": "72212e7f40c6"
+    },
+    "B": {
+      "label": "Soft Solid, Seventy Percent",
+      "sha12": "d36d921f1f10"
+    }
+  },
+  "c15": {
+    "A": {
+      "label": "Clean Tint",
+      "sha12": "a63dc7c959ef"
+    },
+    "B": {
+      "label": "Soft Solid",
+      "sha12": "dd73414e0668"
+    }
+  },
+  "c16": {
+    "A": {
+      "label": "Neutral Glyph",
+      "sha12": "67c6cd27eaa8"
+    },
+    "B": {
+      "label": "Refined Frosted",
+      "sha12": "8af82012d81c"
+    }
+  },
+  "c17": {
+    "A": {
+      "label": "Clean Tint",
+      "sha12": "38c4461729a8"
+    },
+    "B": {
+      "label": "Refined Frosted",
+      "sha12": "d4e608aa9313"
+    }
+  },
+  "c18": {
+    "A": {
+      "label": "Soft Solid",
+      "sha12": "46d9061732cb"
+    },
+    "B": {
+      "label": "Neutral Glyph",
+      "sha12": "c63f3b7cf938"
+    }
+  }
+}
