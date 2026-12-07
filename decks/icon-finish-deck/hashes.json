@@ -1,0 +1,212 @@
+{
+  "c1": {
+    "A": {
+      "label": "Whisper Tint",
+      "sha12": "43281f578c4b"
+    },
+    "B": {
+      "label": "Clear Tint",
+      "sha12": "cf4eb7ff4a5a"
+    }
+  },
+  "c2": {
+    "A": {
+      "label": "Softened Solid",
+      "sha12": "d55f1f2a0f94"
+    },
+    "B": {
+      "label": "Tint With Colored Symbol",
+      "sha12": "8bcd38f89b68"
+    }
+  },
+  "c3": {
+    "A": {
+      "label": "Flat Tint",
+      "sha12": "092c8006fa00"
+    },
+    "B": {
+      "label": "Soft Gradient Tint",
+      "sha12": "39452d75f2e6"
+    }
+  },
+  "c4": {
+    "A": {
+      "label": "White Tile",
+      "sha12": "2b5bb83514f1"
+    },
+    "B": {
+      "label": "Warm Cream Tile",
+      "sha12": "ce1a2653d73d"
+    }
+  },
+  "c5": {
+    "A": {
+      "label": "Frosted Glass",
+      "sha12": "d35784033281"
+    },
+    "B": {
+      "label": "Clear Color Wash",
+      "sha12": "7e4306e62880"
+    }
+  },
+  "c6": {
+    "A": {
+      "label": "Tinted Hairline Ring",
+      "sha12": "a97c493567b2"
+    },
+    "B": {
+      "label": "Crisp White Rim",
+      "sha12": "333b80d2dd42"
+    }
+  },
+  "c7": {
+    "A": {
+      "label": "No Ring",
+      "sha12": "9216f876a1ea"
+    },
+    "B": {
+      "label": "Double Ring",
+      "sha12": "1c384a8094f8"
+    }
+  },
+  "c8": {
+    "A": {
+      "label": "Circle",
+      "sha12": "8a3240c789bb"
+    },
+    "B": {
+      "label": "Squircle",
+      "sha12": "f85be36c71a6"
+    }
+  },
+  "c9": {
+    "A": {
+      "label": "Tighter Corners",
+      "sha12": "5c9d4b15c49f"
+    },
+    "B": {
+      "label": "Softer Corners",
+      "sha12": "9a7589b2c948"
+    }
+  },
+  "c10": {
+    "A": {
+      "label": "Close Crisp Shadow",
+      "sha12": "89ce20da15a3"
+    },
+    "B": {
+      "label": "Soft Lifted Shadow",
+      "sha12": "a3b05ca56221"
+    }
+  },
+  "c11": {
+    "A": {
+      "label": "Pressed Into The Tile",
+      "sha12": "f153ba62a258"
+    },
+    "B": {
+      "label": "Raised Off The Tile",
+      "sha12": "ed394db693eb"
+    }
+  },
+  "c12": {
+    "A": {
+      "label": "Matte",
+      "sha12": "dcc7f734503d"
+    },
+    "B": {
+      "label": "Soft Top Highlight",
+      "sha12": "67b88e1a952d"
+    }
+  },
+  "c13": {
+    "A": {
+      "label": "Halo Duotone",
+      "sha12": "f407292727d0"
+    },
+    "B": {
+      "label": "Symbol Echo",
+      "sha12": "d18173b5e1eb"
+    }
+  },
+  "c14": {
+    "A": {
+      "label": "Icon Color",
+      "sha12": "5bc2f9f2efee"
+    },
+    "B": {
+      "label": "Deeper Shade",
+      "sha12": "55c7aa217612"
+    }
+  },
+  "c15": {
+    "A": {
+      "label": "Plus Terracotta",
+      "sha12": "6f9fca5aa1d0"
+    },
+    "B": {
+      "label": "Warm Taupe",
+      "sha12": "f5005cea39d5"
+    }
+  },
+  "c16": {
+    "A": {
+      "label": "Essentials Green",
+      "sha12": "0902e161d3d6"
+    },
+    "B": {
+      "label": "Complete Blue",
+      "sha12": "c1f184adf6fa"
+    }
+  },
+  "c17": {
+    "A": {
+      "label": "Tinted Squircle",
+      "sha12": "67cf20e3006e"
+    },
+    "B": {
+      "label": "White Circle With Ring",
+      "sha12": "b7fc7b577878"
+    }
+  },
+  "c18": {
+    "A": {
+      "label": "Frosted With Top Light",
+      "sha12": "49754a5bd4bc"
+    },
+    "B": {
+      "label": "Pressed Gradient Squircle",
+      "sha12": "96fb9bd72824"
+    }
+  },
+  "c19": {
+    "A": {
+      "label": "Tinted Squircle",
+      "sha12": "244a43b9f54c"
+    },
+    "B": {
+      "label": "White Circle With Ring",
+      "sha12": "e435acdd5750"
+    }
+  },
+  "c20": {
+    "A": {
+      "label": "Tinted Squircle",
+      "sha12": "86b6c7fc5e79"
+    },
+    "B": {
+      "label": "White Circle With Ring",
+      "sha12": "3d5cfd8f71a5"
+    }
+  },
+  "c21": {
+    "A": {
+      "label": "Frosted With Top Light",
+      "sha12": "e6e9a9856720"
+    },
+    "B": {
+      "label": "Pressed Gradient Squircle",
+      "sha12": "649e1f42aae6"
+    }
+  }
+}
