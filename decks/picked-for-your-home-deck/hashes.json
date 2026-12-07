@@ -1,0 +1,162 @@
+{
+  "c1": {
+    "A": {
+      "label": "32px Icon",
+      "sha12": "c2902b1fd877"
+    },
+    "B": {
+      "label": "40px Icon",
+      "sha12": "8858bcbaee70"
+    }
+  },
+  "c2": {
+    "A": {
+      "label": "Tinted Circle",
+      "sha12": "496777dc3262"
+    },
+    "B": {
+      "label": "Small Rounded Tile",
+      "sha12": "a2c663ee6259"
+    }
+  },
+  "c3": {
+    "A": {
+      "label": "Compact List Rows",
+      "sha12": "ab3b2bba9525"
+    },
+    "B": {
+      "label": "Two-Column Small Cards",
+      "sha12": "6601fcf2fe5b"
+    }
+  },
+  "c4": {
+    "A": {
+      "label": "Opens In Place",
+      "sha12": "d9c118eb3c47"
+    },
+    "B": {
+      "label": "Opens A Sheet",
+      "sha12": "99ebf8166402"
+    }
+  },
+  "c5": {
+    "A": {
+      "label": "Price Under The Name",
+      "sha12": "bbe2c4254bae"
+    },
+    "B": {
+      "label": "Price In An Inset Pill",
+      "sha12": "61aefeba2f7e"
+    }
+  },
+  "c6": {
+    "A": {
+      "label": "Round Plus, 44px",
+      "sha12": "2529cdb0ffa3"
+    },
+    "B": {
+      "label": "+ Add Pill",
+      "sha12": "45ddf8a172a2"
+    }
+  },
+  "c7": {
+    "A": {
+      "label": "Checkbox",
+      "sha12": "e58f942ed99a"
+    },
+    "B": {
+      "label": "Switch",
+      "sha12": "13478d9e0675"
+    }
+  },
+  "c8": {
+    "A": {
+      "label": "Green Ring And Check",
+      "sha12": "203997f55aa7"
+    },
+    "B": {
+      "label": "Pressed In With Undo",
+      "sha12": "eb722ef7a6c8"
+    }
+  },
+  "c9": {
+    "A": {
+      "label": "Name And Price Only",
+      "sha12": "9b1497bc42ed"
+    },
+    "B": {
+      "label": "One-Line Description",
+      "sha12": "d98de46dcf0e"
+    }
+  },
+  "c10": {
+    "A": {
+      "label": "One Grouped Card",
+      "sha12": "368f4b009fcb"
+    },
+    "B": {
+      "label": "Separate Soft Cards",
+      "sha12": "5e34e3f4fdb4"
+    }
+  },
+  "c11": {
+    "A": {
+      "label": "Soft Crisp Lift",
+      "sha12": "7515c3595a31"
+    },
+    "B": {
+      "label": "Whisper Shadow",
+      "sha12": "abaffa745e9e"
+    }
+  },
+  "c12": {
+    "A": {
+      "label": "As Today",
+      "sha12": "d7119a95a161"
+    },
+    "B": {
+      "label": "Small Label With Count",
+      "sha12": "d6d098fd54b1"
+    }
+  },
+  "c13": {
+    "A": {
+      "label": "Two Picks",
+      "sha12": "c5ce2a9dc42e"
+    },
+    "B": {
+      "label": "Three Picks",
+      "sha12": "8b14989f9798"
+    }
+  },
+  "c14": {
+    "A": {
+      "label": "Quiet List",
+      "sha12": "3f154597b25b"
+    },
+    "B": {
+      "label": "Soft Card List",
+      "sha12": "c5d8bfc57467"
+    }
+  },
+  "c15": {
+    "A": {
+      "label": "Slim Chip Strip",
+      "sha12": "1166bc50a01a"
+    },
+    "B": {
+      "label": "One Row That Opens A Sheet",
+      "sha12": "ad0d1bc4e130"
+    }
+  },
+  "c16": {
+    "A": {
+      "label": "Gentle Shrink Of Today",
+      "sha12": "4a5672785a5e"
+    },
+    "B": {
+      "label": "Two-Row Quiet List",
+      "sha12": "8f61738b108d"
+    }
+  }
+}

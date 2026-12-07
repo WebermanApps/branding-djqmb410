@@ -2,6 +2,25 @@
  "agent": "branding",
  "decks": [
   {
+   "id": "picked-for-your-home-deck",
+   "name": "Picked For Your Home Deck",
+   "url": "https://webermanapps.github.io/branding-djqmb410/decks/picked-for-your-home-deck/",
+   "total": 16,
+   "answered": 0,
+   "tag": "Max's Picks",
+   "status": "open",
+   "added": "2026-12-07T11:08:44+07:00",
+   "note": "16 cards. Look options for the Picked for Your Home upgrades on the Next Visit Pick A Day sheet: icon size and container, layout, one row that opens, price, add control, selected state, description, dividers, shadow, header, how many show, and three full-page sets. Pinned on Max's Picks, collapsed by default.",
+   "requested_at": "2026-12-07T11:08:44+07:00",
+   "pinned": true,
+   "new": true,
+   "blurb": "16 cards, ready now, with Notes",
+   "agent": "branding",
+   "made": "2026-12-07",
+   "collapsible": true,
+   "collapsed": true
+  },
+  {
    "id": "visit-scheduled-look-deck",
    "name": "Visit Scheduled Look Deck",
    "url": "https://webermanapps.github.io/branding-djqmb410/decks/visit-scheduled-look-deck/",
@@ -161,7 +180,7 @@
    "made": "2026-10-29"
   }
  ],
- "updated": "2026-12-07T11:00:40+07:00",
+ "updated": "2026-12-07T11:08:44+07:00",
  "done": [
   {
    "id": "welcome-box-branded-items-deck",
@@ -3542,6 +3561,24 @@
  "queued": [],
  "queued_note": "Held back by the 5-deck cap (pinned + decks <= 5). Requested decks never count toward the cap and never show in the header shelf.",
  "requested": [
+  {
+   "id": "picked-for-your-home-deck",
+   "name": "Picked For Your Home Deck",
+   "url": "https://webermanapps.github.io/branding-djqmb410/decks/picked-for-your-home-deck/",
+   "total": 16,
+   "answered": 0,
+   "tag": "Max's Picks",
+   "status": "open",
+   "requested_at": "2026-12-07T11:08:44+07:00",
+   "added": "2026-12-07T11:08:44+07:00",
+   "note": "16 cards. Look options for the Picked for Your Home upgrades on the Next Visit Pick A Day sheet: icon size and container, layout, one row that opens, price, add control, selected state, description, dividers, shadow, header, how many show, and three full-page sets. Pinned on Max's Picks, collapsed by default.",
+   "collapsible": true,
+   "collapsed": true,
+   "pinned": true,
+   "agent": "branding",
+   "made": "2026-12-07",
+   "blurb": "16 cards, ready now, with Notes"
+  },
   {
    "id": "visit-scheduled-look-deck",
    "name": "Visit Scheduled Look Deck",
