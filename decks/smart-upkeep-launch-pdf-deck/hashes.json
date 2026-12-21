@@ -1,0 +1,202 @@
+{
+  "c1": {
+    "A": {
+      "label": "3 Sweatshirts",
+      "sha12": "7408a2205132"
+    },
+    "B": {
+      "label": "6 Sweatshirts",
+      "sha12": "4502cbf33be5"
+    }
+  },
+  "c2": {
+    "A": {
+      "label": "5 Of Each Style",
+      "sha12": "e664d71eb96d"
+    },
+    "B": {
+      "label": "8 Of Each Style",
+      "sha12": "5dfc66953bed"
+    }
+  },
+  "c3": {
+    "A": {
+      "label": "3 Layers",
+      "sha12": "ad2790cd2085"
+    },
+    "B": {
+      "label": "6 Layers",
+      "sha12": "8c29c9ad9d1d"
+    }
+  },
+  "c4": {
+    "A": {
+      "label": "1 Of Each",
+      "sha12": "0b84f3637107"
+    },
+    "B": {
+      "label": "2 Of Each",
+      "sha12": "80344025c483"
+    }
+  },
+  "c5": {
+    "A": {
+      "label": "2 Caps + 2 Beanies",
+      "sha12": "e307917b2067"
+    },
+    "B": {
+      "label": "4 Caps + 4 Beanies",
+      "sha12": "ec529c6cd619"
+    }
+  },
+  "c6": {
+    "A": {
+      "label": "Lean Tech Kit",
+      "sha12": "4f023f4fb714"
+    },
+    "B": {
+      "label": "Kit With Spares",
+      "sha12": "838fb8a83820"
+    }
+  },
+  "c7": {
+    "A": {
+      "label": "15 Yard Signs",
+      "sha12": "56da29a3cdfe"
+    },
+    "B": {
+      "label": "30 Yard Signs",
+      "sha12": "f8f8213bcbdf"
+    }
+  },
+  "c8": {
+    "A": {
+      "label": "250 Mailers",
+      "sha12": "81df87fc2198"
+    },
+    "B": {
+      "label": "500 Mailers",
+      "sha12": "6cb559d53f6f"
+    }
+  },
+  "c9": {
+    "A": {
+      "label": "100 Tags + 250 Stickers",
+      "sha12": "c7dfb67df75e"
+    },
+    "B": {
+      "label": "250 Tags + 250 Stickers",
+      "sha12": "9746b9ddf79b"
+    }
+  },
+  "c10": {
+    "A": {
+      "label": "100 Business Cards",
+      "sha12": "ffd6c2c1496d"
+    },
+    "B": {
+      "label": "250 Business Cards",
+      "sha12": "77d314c1a56d"
+    }
+  },
+  "c11": {
+    "A": {
+      "label": "50 Pens + 5 Buckets",
+      "sha12": "59da34fc0cfe"
+    },
+    "B": {
+      "label": "100 Pens + 10 Buckets",
+      "sha12": "afb48f7abba5"
+    }
+  },
+  "c12": {
+    "A": {
+      "label": "30 Welcome Boxes",
+      "sha12": "a5736ac84434"
+    },
+    "B": {
+      "label": "35 Welcome Boxes",
+      "sha12": "a081a44e6eb6"
+    }
+  },
+  "c13": {
+    "A": {
+      "label": "100 Of Each",
+      "sha12": "c4a926bdb8f4"
+    },
+    "B": {
+      "label": "250 Of Each",
+      "sha12": "1462acfea4b7"
+    }
+  },
+  "c14": {
+    "A": {
+      "label": "30 Of Each Gift",
+      "sha12": "a40fe53d3e4c"
+    },
+    "B": {
+      "label": "35 Of Each Gift",
+      "sha12": "89d3b55d81d1"
+    }
+  },
+  "p15": {
+    "A": {
+      "label": "Executive Split",
+      "sha12": "6c904eff913b"
+    },
+    "B": {
+      "label": "KPI Strip + Stacked Tables",
+      "sha12": "00e501f274a4"
+    }
+  },
+  "p16": {
+    "A": {
+      "label": "Inline Lagoon Links",
+      "sha12": "27239b18f5bd"
+    },
+    "B": {
+      "label": "Link Pills Column",
+      "sha12": "ad53916d1398"
+    }
+  },
+  "p17": {
+    "A": {
+      "label": "Lined Writing Box",
+      "sha12": "e7a2055cda33"
+    },
+    "B": {
+      "label": "Cream Callout With Prompts",
+      "sha12": "9122b0cc199c"
+    }
+  },
+  "p18": {
+    "A": {
+      "label": "Insurance, Storage + Banking",
+      "sha12": "6440cd7b715e"
+    },
+    "B": {
+      "label": "Add HR & First Tech Onboarding",
+      "sha12": "623902496e86"
+    }
+  },
+  "p19": {
+    "A": {
+      "label": "Simple Renamed List",
+      "sha12": "70603168c37f"
+    },
+    "B": {
+      "label": "Grouped By Step",
+      "sha12": "1baf36f35b5d"
+    }
+  },
+  "p20": {
+    "A": {
+      "label": "Compact Checklist",
+      "sha12": "092685881750"
+    },
+    "B": {
+      "label": "Airy Meeting Packet",
+      "sha12": "13e224d67fde"
+    }
+  }
+}

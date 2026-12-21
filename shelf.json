@@ -2,6 +2,25 @@
  "agent": "branding",
  "decks": [
   {
+   "id": "smart-upkeep-launch-pdf-deck",
+   "name": "Smart Upkeep Launch PDF & Quantities",
+   "url": "https://webermanapps.github.io/branding-djqmb410/decks/smart-upkeep-launch-pdf-deck/",
+   "total": 20,
+   "answered": 0,
+   "tag": "Max's Picks",
+   "status": "open",
+   "added": "2026-12-21T12:46:45+07:00",
+   "requested_at": "2026-12-21T12:46:45+07:00",
+   "note": "20 cards. Small-batch quantities (about 30 sign-ups, 1 technician, a little extra apparel to give away) for apparel, yard signs and misc, print and the welcome package, with product photos, supplier prices and line totals; then Page 1 cost summary layouts with 20% van down, clickable links, Banking & Stripe notes box styles, which sections get notes, HR & First Tech Onboarding with Gusto, and PDF density. Pinned on Max's Picks, collapsed by default.",
+   "pinned": true,
+   "new": true,
+   "blurb": "20 cards, ready now, with Notes",
+   "agent": "branding",
+   "made": "2026-12-21",
+   "collapsible": true,
+   "collapsed": true
+  },
+  {
    "id": "moats-and-agents-deck",
    "name": "Moats & Agents Deck",
    "url": "https://webermanapps.github.io/branding-djqmb410/decks/moats-and-agents-deck/",
@@ -104,7 +123,7 @@
    "made": "2026-10-29"
   }
  ],
- "updated": "2026-12-07T21:34:36+07:00",
+ "updated": "2026-12-21T12:46:45+07:00",
  "done": [
   {
    "id": "welcome-box-branded-items-deck",
@@ -3541,6 +3560,25 @@
  "queued": [],
  "queued_note": "Held back by the 5-deck cap (pinned + decks <= 5). Requested decks never count toward the cap and never show in the header shelf.",
  "requested": [
+  {
+   "id": "smart-upkeep-launch-pdf-deck",
+   "name": "Smart Upkeep Launch PDF & Quantities",
+   "url": "https://webermanapps.github.io/branding-djqmb410/decks/smart-upkeep-launch-pdf-deck/",
+   "total": 20,
+   "answered": 0,
+   "tag": "Max's Picks",
+   "status": "open",
+   "added": "2026-12-21T12:46:45+07:00",
+   "requested_at": "2026-12-21T12:46:45+07:00",
+   "note": "20 cards. Small-batch quantities (about 30 sign-ups, 1 technician, a little extra apparel to give away) for apparel, yard signs and misc, print and the welcome package, with product photos, supplier prices and line totals; then Page 1 cost summary layouts with 20% van down, clickable links, Banking & Stripe notes box styles, which sections get notes, HR & First Tech Onboarding with Gusto, and PDF density. Pinned on Max's Picks, collapsed by default.",
+   "pinned": true,
+   "new": true,
+   "blurb": "20 cards, ready now, with Notes",
+   "agent": "branding",
+   "made": "2026-12-21",
+   "collapsible": true,
+   "collapsed": true
+  },
   {
    "id": "team-improvement-deck-round-four",
    "name": "Team Improvement Deck",
