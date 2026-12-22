@@ -1,7 +1,27 @@
 {
   "agent": "branding",
-  "decks": [],
-  "updated": "2026-12-22T13:05:00+07:00",
+  "decks": [
+    {
+      "id": "prop-board-improvement-deck",
+      "name": "Prop Board Polish & UX",
+      "url": "https://webermanapps.github.io/branding-djqmb410/decks/prop-board-improvement-deck/",
+      "total": 20,
+      "answered": 0,
+      "tag": "Max's Picks",
+      "status": "open",
+      "added": "2026-12-22T13:13:50+07:00",
+      "requested_at": "2026-12-22T13:13:50+07:00",
+      "note": "20 cards grounded in Prop's real Mellow Wood and Wickfield dashboard: top header & sticky bar, light surfaces & no-gold palette, top utility drawers, enriched property switcher, hero header, 2-column mobile Status Check, severity-sorted alert chips with ! Owed To Me (Water / Sewer Bill-Back), Taxes & chip detail tray, Key Dates timeline, Key Figures, 12-Month Cash Flow, Financial Statement inline expand, fixing the half-width Documents drawer, Missing-First Documents, Invoices & Receipts action rows, To-Do List with delete-one & Delete All, mobile 390px flow & chat clearance, typography & non-wrapping badges, Routines & plain footer, and whole-page direction.",
+      "pinned": true,
+      "new": true,
+      "blurb": "20 cards, ready now, with Notes",
+      "agent": "branding",
+      "made": "2026-12-22",
+      "collapsible": true,
+      "collapsed": true
+    }
+  ],
+  "updated": "2026-12-22T13:13:50+07:00",
   "done": [
     {
       "id": "welcome-box-branded-items-deck",
@@ -249,7 +269,7 @@
       "tag": "Max's Picks",
       "status": "done",
       "added": "2026-10-30T14:44:01+07:00",
-      "note": "Machan Oct 30 2026 \u2014 Smart Upkeep logo placement beyond hoodie and jacket: cap, classic polo, zip polo, tech tee, quarter-zip, long-sleeve crew, crew sweater, beanie, rain jacket. Logo vs no logo per item.",
+      "note": "Machan Oct 30 2026 — Smart Upkeep logo placement beyond hoodie and jacket: cap, classic polo, zip polo, tech tee, quarter-zip, long-sleeve crew, crew sweater, beanie, rain jacket. Logo vs no logo per item.",
       "requested_at": "2026-10-30T14:44:01+07:00",
       "pinned": true,
       "new": true,
@@ -267,7 +287,7 @@
       "tag": "Max's Picks",
       "status": "done",
       "added": "2026-10-30T14:46:45+07:00",
-      "note": "Machan Oct 30 2026 \u2014 Smart Upkeep apparel colours: Oct 29 accents (terracotta/lagoon/stone) vs all white/grey/charcoal/black, per item: polo outfit, pants, hoodie, softshell, beanie, gloves.",
+      "note": "Machan Oct 30 2026 — Smart Upkeep apparel colours: Oct 29 accents (terracotta/lagoon/stone) vs all white/grey/charcoal/black, per item: polo outfit, pants, hoodie, softshell, beanie, gloves.",
       "requested_at": "2026-10-30T14:46:45+07:00",
       "pinned": true,
       "new": true,
@@ -285,7 +305,7 @@
       "tag": "Max's Picks",
       "status": "done",
       "added": "2026-10-30T14:49:02+07:00",
-      "note": "Machan Oct 30 2026 \u2014 Smart Upkeep boots and belt: black vs brown for Carhartt Wedge, KEEN Cincinnati, KEEN San Jose (soft toe, waterproof) and Main Street Forge Classic belt. Real product photos, prices and links.",
+      "note": "Machan Oct 30 2026 — Smart Upkeep boots and belt: black vs brown for Carhartt Wedge, KEEN Cincinnati, KEEN San Jose (soft toe, waterproof) and Main Street Forge Classic belt. Real product photos, prices and links.",
       "requested_at": "2026-10-30T14:49:02+07:00",
       "pinned": true,
       "new": true,
@@ -419,7 +439,7 @@
       "at": "2026-10-28T21:20:17+07:00",
       "name": "Command Center Tools & Equipment Tile",
       "status": "superseded",
-      "note": "Superseded Oct 28 ~9:12 PM ICT by command-center-tools-van-shop-tile-deck-9o9eqp \u2014 van blocks + At the Shop remake (Machan / UpKeep Develop). Live: https://webermanapps.github.io/branding-djqmb410/decks/command-center-tools-van-shop-tile-deck-9o9eqp/",
+      "note": "Superseded Oct 28 ~9:12 PM ICT by command-center-tools-van-shop-tile-deck-9o9eqp — van blocks + At the Shop remake (Machan / UpKeep Develop). Live: https://webermanapps.github.io/branding-djqmb410/decks/command-center-tools-van-shop-tile-deck-9o9eqp/",
       "url": "https://webermanapps.github.io/branding-djqmb410/decks/command-center-tools-equipment-tile-deck-9ilqo3/",
       "total": 6,
       "answered": 0,
@@ -1286,7 +1306,7 @@
     {
       "id": "kanji-t-deck-2",
       "at": "2026-10-21T18:36:42+07:00",
-      "name": "Kanji T Deck 2: Carved Gold \u5de5",
+      "name": "Kanji T Deck 2: Carved Gold 工",
       "answered": 5,
       "total": 7
     },
@@ -1678,7 +1698,7 @@
     {
       "id": "household-rainy-day-kit-chiang-mai-deck-8ixe50",
       "at": "2026-10-27T16:01:27+07:00",
-      "name": "Rainy-Day Kit \u2014 Chiang Mai",
+      "name": "Rainy-Day Kit — Chiang Mai",
       "answered": 10,
       "total": 10
     },
@@ -1962,7 +1982,7 @@
       "tag": "Max's Picks",
       "status": "open",
       "added": "2026-10-31T22:00:00+07:00",
-      "note": "Machan Oct 31 2026 \u2014 van rear-door conflict: Van Lock version (sweep, logo left door, QR right door) vs re-sent Oct 29 version (beltline, big logo spanning both doors). Rear, side, overall.",
+      "note": "Machan Oct 31 2026 — van rear-door conflict: Van Lock version (sweep, logo left door, QR right door) vs re-sent Oct 29 version (beltline, big logo spanning both doors). Rear, side, overall.",
       "requested_at": "2026-10-31T22:00:00+07:00",
       "pinned": true,
       "new": true,
@@ -1979,7 +1999,7 @@
       "tag": "Max's Picks",
       "status": "open",
       "added": "2026-10-31T13:26:01+07:00",
-      "note": "Machan Oct 31 2026 \u2014 tagline round 2: skipped line, 3 keeper head-to-heads, 2 refinements, van line and yard sign line. Target final 4\u20135.",
+      "note": "Machan Oct 31 2026 — tagline round 2: skipped line, 3 keeper head-to-heads, 2 refinements, van line and yard sign line. Target final 4–5.",
       "requested_at": "2026-10-31T13:26:01+07:00",
       "pinned": true,
       "new": true,
@@ -1996,7 +2016,7 @@
       "tag": "Max's Picks",
       "status": "done",
       "added": "2026-11-01T12:09:52+07:00",
-      "note": "Machan Nov 1 2026 \u2014 Smart Upkeep 18 launch marketing ideas, Keep (A) or Cut (B).",
+      "note": "Machan Nov 1 2026 — Smart Upkeep 18 launch marketing ideas, Keep (A) or Cut (B).",
       "requested_at": "2026-11-01T12:09:52+07:00",
       "pinned": true,
       "new": true,
@@ -2014,7 +2034,7 @@
       "tag": "Max's Picks",
       "status": "done",
       "added": "2026-11-01T12:08:38+07:00",
-      "note": "Machan Nov 1 2026 \u2014 Smart Upkeep Instagram/Facebook launch carousel styles: cover, flow, header colour, last slide, shape.",
+      "note": "Machan Nov 1 2026 — Smart Upkeep Instagram/Facebook launch carousel styles: cover, flow, header colour, last slide, shape.",
       "requested_at": "2026-11-01T12:08:38+07:00",
       "pinned": true,
       "new": true,
@@ -2032,7 +2052,7 @@
       "tag": "Max's Picks",
       "status": "done",
       "added": "2026-11-01T12:08:01+07:00",
-      "note": "Machan Nov 1 2026 \u2014 Smart Upkeep visit report phone UI: opening, photos, checklist, notes, next visit.",
+      "note": "Machan Nov 1 2026 — Smart Upkeep visit report phone UI: opening, photos, checklist, notes, next visit.",
       "requested_at": "2026-11-01T12:08:01+07:00",
       "pinned": true,
       "new": true,
@@ -2050,7 +2070,7 @@
       "tag": "Max's Picks",
       "status": "done",
       "added": "2026-11-01T12:07:22+07:00",
-      "note": "Machan Nov 1 2026 \u2014 Smart Upkeep founding member offer: launch perk, referral reward, early-signer pitch, launch webinar (party scrapped), badge.",
+      "note": "Machan Nov 1 2026 — Smart Upkeep founding member offer: launch perk, referral reward, early-signer pitch, launch webinar (party scrapped), badge.",
       "requested_at": "2026-11-01T12:07:22+07:00",
       "pinned": true,
       "new": true,
@@ -2068,7 +2088,7 @@
       "tag": "Max's Picks",
       "status": "open",
       "added": "2026-11-01T21:13:27+07:00",
-      "note": "Machan Nov 1 2026 \u2014 Smart Upkeep pre-launch buzz: waitlist ask, coming-soon teasers, countdown counter and length, teaser channel, post-sign-up step.",
+      "note": "Machan Nov 1 2026 — Smart Upkeep pre-launch buzz: waitlist ask, coming-soon teasers, countdown counter and length, teaser channel, post-sign-up step.",
       "requested_at": "2026-11-01T21:13:27+07:00",
       "pinned": true,
       "new": true,
@@ -2086,7 +2106,7 @@
       "tag": "Max's Picks",
       "status": "open",
       "added": "2026-11-01T21:13:27+07:00",
-      "note": "Machan Nov 1 2026 \u2014 Smart Upkeep social launch: platforms, short video, post type, cadence, content pillars (tech tips, Home Record demos, seasonal checklists, van and visit stories); 4:5 van cover locked.",
+      "note": "Machan Nov 1 2026 — Smart Upkeep social launch: platforms, short video, post type, cadence, content pillars (tech tips, Home Record demos, seasonal checklists, van and visit stories); 4:5 van cover locked.",
       "requested_at": "2026-11-01T21:13:27+07:00",
       "pinned": true,
       "new": true,
@@ -2104,7 +2124,7 @@
       "tag": "Max's Picks",
       "status": "open",
       "added": "2026-11-01T21:13:27+07:00",
-      "note": "Machan Nov 1 2026 \u2014 Smart Upkeep local partnerships: realtors, home inspectors, title companies, partner reward.",
+      "note": "Machan Nov 1 2026 — Smart Upkeep local partnerships: realtors, home inspectors, title companies, partner reward.",
       "requested_at": "2026-11-01T21:13:27+07:00",
       "pinned": true,
       "new": true,
@@ -2122,7 +2142,7 @@
       "tag": "Max's Picks",
       "status": "open",
       "added": "2026-11-02T12:59:51+07:00",
-      "note": "Machan Nov 2 2026 \u2014 Smart Upkeep Command Center messages and chat: bubble style, open-message badge colour, yes/no quick replies, Ask Anything AI summary, list sort order.",
+      "note": "Machan Nov 2 2026 — Smart Upkeep Command Center messages and chat: bubble style, open-message badge colour, yes/no quick replies, Ask Anything AI summary, list sort order.",
       "requested_at": "2026-11-02T12:59:51+07:00",
       "pinned": true,
       "new": true,
@@ -2140,7 +2160,7 @@
       "tag": "Max's Picks",
       "status": "open",
       "added": "2026-11-02T12:59:51+07:00",
-      "note": "Machan Nov 2 2026 \u2014 Smart Upkeep Command Center member summary: tabs vs long scroll, visits vs systems first, health score, staff notes field, call/text button.",
+      "note": "Machan Nov 2 2026 — Smart Upkeep Command Center member summary: tabs vs long scroll, visits vs systems first, health score, staff notes field, call/text button.",
       "requested_at": "2026-11-02T12:59:51+07:00",
       "pinned": true,
       "new": true,
@@ -2158,7 +2178,7 @@
       "tag": "Max's Picks",
       "status": "open",
       "added": "2026-11-02T12:59:51+07:00",
-      "note": "Machan Nov 2 2026 \u2014 Smart Upkeep Command Center ping log: row density, colour per ping type, group by day, gas/CO/flooding alerts pinned red, time format.",
+      "note": "Machan Nov 2 2026 — Smart Upkeep Command Center ping log: row density, colour per ping type, group by day, gas/CO/flooding alerts pinned red, time format.",
       "requested_at": "2026-11-02T12:59:51+07:00",
       "pinned": true,
       "new": true,
@@ -2176,7 +2196,7 @@
       "tag": "Max's Picks",
       "status": "open",
       "added": "2026-11-02T12:59:51+07:00",
-      "note": "Machan Nov 2 2026 \u2014 Smart Upkeep Command Center financial: big number vs sparkline, monthly vs yearly, goal bar to 100 members, failed-payments badge, goal type.",
+      "note": "Machan Nov 2 2026 — Smart Upkeep Command Center financial: big number vs sparkline, monthly vs yearly, goal bar to 100 members, failed-payments badge, goal type.",
       "requested_at": "2026-11-02T12:59:51+07:00",
       "pinned": true,
       "new": true,
@@ -2194,7 +2214,7 @@
       "tag": "Max's Picks",
       "status": "open",
       "added": "2026-11-02T12:59:51+07:00",
-      "note": "Machan Nov 2 2026 \u2014 Smart Upkeep Command Center tools and order approval: dot vs colour box, auto-reorder vs ask, approval limit, supplier display.",
+      "note": "Machan Nov 2 2026 — Smart Upkeep Command Center tools and order approval: dot vs colour box, auto-reorder vs ask, approval limit, supplier display.",
       "requested_at": "2026-11-02T12:59:51+07:00",
       "pinned": true,
       "new": true,
@@ -2231,7 +2251,7 @@
       "tag": "Max's Picks",
       "status": "open",
       "added": "2026-11-02T13:32:38+07:00",
-      "note": "Machan Nov 2 2026 \u2014 Crazy Founding 25 offer for family and friends in metro Detroit; lead deal is 2 years up front at half price.",
+      "note": "Machan Nov 2 2026 — Crazy Founding 25 offer for family and friends in metro Detroit; lead deal is 2 years up front at half price.",
       "requested_at": "2026-11-02T13:32:38+07:00",
       "pinned": true,
       "new": true,
@@ -2249,7 +2269,7 @@
       "tag": "Max's Picks",
       "status": "open",
       "added": "2026-11-02T13:12:50+07:00",
-      "note": "Machan Nov 2 2026 \u2014 Smart Upkeep warm launch: first 25 homes from people Machan knows, friend-to-friend tone.",
+      "note": "Machan Nov 2 2026 — Smart Upkeep warm launch: first 25 homes from people Machan knows, friend-to-friend tone.",
       "requested_at": "2026-11-02T13:12:50+07:00",
       "pinned": true,
       "new": true,
@@ -2267,7 +2287,7 @@
       "tag": "Max's Picks",
       "status": "open",
       "added": "2026-11-02T13:12:50+07:00",
-      "note": "Machan Nov 2 2026 \u2014 Smart Upkeep warm launch: first 25 homes from people Machan knows, friend-to-friend tone.",
+      "note": "Machan Nov 2 2026 — Smart Upkeep warm launch: first 25 homes from people Machan knows, friend-to-friend tone.",
       "requested_at": "2026-11-02T13:12:50+07:00",
       "pinned": true,
       "new": true,
@@ -2285,7 +2305,7 @@
       "tag": "Max's Picks",
       "status": "open",
       "added": "2026-11-02T13:12:50+07:00",
-      "note": "Machan Nov 2 2026 \u2014 Smart Upkeep warm launch: first 25 homes from people Machan knows, friend-to-friend tone.",
+      "note": "Machan Nov 2 2026 — Smart Upkeep warm launch: first 25 homes from people Machan knows, friend-to-friend tone.",
       "requested_at": "2026-11-02T13:12:50+07:00",
       "pinned": true,
       "new": true,
@@ -2303,7 +2323,7 @@
       "tag": "Max's Picks",
       "status": "open",
       "added": "2026-11-02T13:12:50+07:00",
-      "note": "Machan Nov 2 2026 \u2014 Smart Upkeep warm launch: first 25 homes from people Machan knows, friend-to-friend tone.",
+      "note": "Machan Nov 2 2026 — Smart Upkeep warm launch: first 25 homes from people Machan knows, friend-to-friend tone.",
       "requested_at": "2026-11-02T13:12:50+07:00",
       "pinned": true,
       "new": true,
@@ -2321,7 +2341,7 @@
       "tag": "Max's Picks",
       "status": "open",
       "added": "2026-11-02T14:04:35+07:00",
-      "note": "Machan Nov 2 2026 \u2014 Founding 25 offer card: 2 Years For The Price Of 1.",
+      "note": "Machan Nov 2 2026 — Founding 25 offer card: 2 Years For The Price Of 1.",
       "requested_at": "2026-11-02T14:04:35+07:00",
       "pinned": true,
       "new": true,
@@ -3106,7 +3126,7 @@
     {
       "id": "shop-a-la-carte-scroll-deck",
       "at": "2026-11-12T20:02:42+07:00",
-      "name": "Shop \u00c0 La Carte Scroll",
+      "name": "Shop À La Carte Scroll",
       "answered": 2,
       "total": 3
     },
@@ -3253,7 +3273,7 @@
     {
       "id": "a-la-carte-warm-look-deck",
       "at": "2026-11-13T21:15:16+07:00",
-      "name": "\u00c0 La Carte Warm Look Deck",
+      "name": "À La Carte Warm Look Deck",
       "answered": 5,
       "total": 6
     },
@@ -3419,6 +3439,25 @@
   "queued": [],
   "queued_note": "Held back by the 5-deck cap (pinned + decks <= 5). Requested decks never count toward the cap and never show in the header shelf.",
   "requested": [
+    {
+      "id": "prop-board-improvement-deck",
+      "name": "Prop Board Polish & UX",
+      "url": "https://webermanapps.github.io/branding-djqmb410/decks/prop-board-improvement-deck/",
+      "total": 20,
+      "answered": 0,
+      "tag": "Max's Picks",
+      "status": "open",
+      "added": "2026-12-22T13:13:50+07:00",
+      "requested_at": "2026-12-22T13:13:50+07:00",
+      "note": "20 cards grounded in Prop's real Mellow Wood and Wickfield dashboard: top header & sticky bar, light surfaces & no-gold palette, top utility drawers, enriched property switcher, hero header, 2-column mobile Status Check, severity-sorted alert chips with ! Owed To Me (Water / Sewer Bill-Back), Taxes & chip detail tray, Key Dates timeline, Key Figures, 12-Month Cash Flow, Financial Statement inline expand, fixing the half-width Documents drawer, Missing-First Documents, Invoices & Receipts action rows, To-Do List with delete-one & Delete All, mobile 390px flow & chat clearance, typography & non-wrapping badges, Routines & plain footer, and whole-page direction.",
+      "pinned": true,
+      "new": true,
+      "blurb": "20 cards, ready now, with Notes",
+      "agent": "branding",
+      "made": "2026-12-22",
+      "collapsible": true,
+      "collapsed": true
+    },
     {
       "id": "smart-upkeep-launch-pdf-deck",
       "name": "Smart Upkeep Launch PDF & Quantities",
@@ -5012,7 +5051,7 @@
     },
     {
       "id": "member-app-look-computer-deck-p4chc8",
-      "name": "Member App Look \u2014 Computer",
+      "name": "Member App Look — Computer",
       "url": "https://webermanapps.github.io/branding-djqmb410/decks/member-app-look-computer-deck-p4chc8/",
       "total": 10,
       "answered": 0,
@@ -5028,7 +5067,7 @@
     },
     {
       "id": "member-app-look-tablet-deck-djgh48",
-      "name": "Member App Look \u2014 Tablet",
+      "name": "Member App Look — Tablet",
       "url": "https://webermanapps.github.io/branding-djqmb410/decks/member-app-look-tablet-deck-djgh48/",
       "total": 10,
       "answered": 0,
@@ -5044,7 +5083,7 @@
     },
     {
       "id": "member-app-look-phone-deck-ygikc2",
-      "name": "Member App Look \u2014 Phone",
+      "name": "Member App Look — Phone",
       "url": "https://webermanapps.github.io/branding-djqmb410/decks/member-app-look-phone-deck-ygikc2/",
       "total": 10,
       "answered": 0,
@@ -5894,7 +5933,7 @@
       "status": "removed_for_edge_safe_crop_fix",
       "requested_at": "2026-10-27T15:45:00+07:00",
       "added": "2026-10-27T15:49:13+07:00",
-      "note": "Machan via UpKeep Develop Oct 27 ~3:45 PM ICT \u2014 fresh-start Member/Tech phone layout decks (look + function of existing sections).",
+      "note": "Machan via UpKeep Develop Oct 27 ~3:45 PM ICT — fresh-start Member/Tech phone layout decks (look + function of existing sections).",
       "cleared_at": "2026-10-27T16:16:21+07:00"
     },
     {
@@ -5907,7 +5946,7 @@
       "status": "removed_for_edge_safe_crop_fix",
       "requested_at": "2026-10-27T15:45:00+07:00",
       "added": "2026-10-27T15:49:13+07:00",
-      "note": "Machan via UpKeep Develop Oct 27 ~3:45 PM ICT \u2014 fresh-start Member/Tech phone layout decks (look + function of existing sections).",
+      "note": "Machan via UpKeep Develop Oct 27 ~3:45 PM ICT — fresh-start Member/Tech phone layout decks (look + function of existing sections).",
       "cleared_at": "2026-10-27T16:16:21+07:00"
     },
     {
@@ -5920,7 +5959,7 @@
       "status": "removed_for_edge_safe_crop_fix",
       "requested_at": "2026-10-27T15:45:00+07:00",
       "added": "2026-10-27T15:49:13+07:00",
-      "note": "Machan via UpKeep Develop Oct 27 ~3:45 PM ICT \u2014 fresh-start Member/Tech phone layout decks (look + function of existing sections).",
+      "note": "Machan via UpKeep Develop Oct 27 ~3:45 PM ICT — fresh-start Member/Tech phone layout decks (look + function of existing sections).",
       "cleared_at": "2026-10-27T16:16:21+07:00"
     },
     {
@@ -5933,12 +5972,12 @@
       "status": "removed_for_edge_safe_crop_fix",
       "requested_at": "2026-10-27T15:45:00+07:00",
       "added": "2026-10-27T15:49:13+07:00",
-      "note": "Machan via UpKeep Develop Oct 27 ~3:45 PM ICT \u2014 fresh-start Member/Tech phone layout decks (look + function of existing sections).",
+      "note": "Machan via UpKeep Develop Oct 27 ~3:45 PM ICT — fresh-start Member/Tech phone layout decks (look + function of existing sections).",
       "cleared_at": "2026-10-27T16:16:21+07:00"
     },
     {
       "id": "household-schedule-week-sync-deck-b78018",
-      "name": "Schedule \u2014 Week & Sync",
+      "name": "Schedule — Week & Sync",
       "url": "https://webermanapps.github.io/branding-djqmb410/decks/household-schedule-week-sync-deck-b78018/",
       "total": 10,
       "answered": 0,
@@ -5954,7 +5993,7 @@
     },
     {
       "id": "household-rainy-day-fresh-outings-deck-4xomdy",
-      "name": "Rainy Day \u2014 Fresh Outings",
+      "name": "Rainy Day — Fresh Outings",
       "url": "https://webermanapps.github.io/branding-djqmb410/decks/household-rainy-day-fresh-outings-deck-4xomdy/",
       "total": 10,
       "answered": 0,
@@ -5978,7 +6017,7 @@
       "status": "removed",
       "requested_at": "2026-10-27T15:39:15+07:00",
       "added": "2026-10-27T15:39:33+07:00",
-      "note": "Machan Oct 27 ~3:30 ICT continue Household: Maple Play & Learning, Rainy-Day Kit Chiang Mai, Day Trips Chiang Mai. Agent=household. Schedule Setup already live \u2014 not rebuilt.",
+      "note": "Machan Oct 27 ~3:30 ICT continue Household: Maple Play & Learning, Rainy-Day Kit Chiang Mai, Day Trips Chiang Mai. Agent=household. Schedule Setup already live — not rebuilt.",
       "removed_at": "2026-10-29T14:31:25+07:00",
       "removed_from": "requested",
       "board": "branding-djqmb410#picks",
@@ -5986,7 +6025,7 @@
     },
     {
       "id": "household-day-trips-chiang-mai-deck-x1qga4",
-      "name": "Day Trips \u2014 Chiang Mai",
+      "name": "Day Trips — Chiang Mai",
       "url": "https://webermanapps.github.io/branding-djqmb410/decks/household-day-trips-chiang-mai-deck-x1qga4/",
       "total": 10,
       "answered": 0,
@@ -5994,7 +6033,7 @@
       "status": "removed",
       "requested_at": "2026-10-27T15:39:15+07:00",
       "added": "2026-10-27T15:39:33+07:00",
-      "note": "Machan Oct 27 ~3:30 ICT continue Household: Maple Play & Learning, Rainy-Day Kit Chiang Mai, Day Trips Chiang Mai. Agent=household. Schedule Setup already live \u2014 not rebuilt.",
+      "note": "Machan Oct 27 ~3:30 ICT continue Household: Maple Play & Learning, Rainy-Day Kit Chiang Mai, Day Trips Chiang Mai. Agent=household. Schedule Setup already live — not rebuilt.",
       "removed_at": "2026-10-29T14:31:25+07:00",
       "removed_from": "requested",
       "board": "branding-djqmb410#picks",
@@ -6148,7 +6187,7 @@
     },
     {
       "id": "member-computer-look-tight-cream-deck-ph7w6b",
-      "name": "Computer Look \u2014 Tight Cream",
+      "name": "Computer Look — Tight Cream",
       "url": "https://webermanapps.github.io/branding-djqmb410/decks/member-computer-look-tight-cream-deck-ph7w6b/",
       "total": 10,
       "answered": 0,
@@ -6164,7 +6203,7 @@
     },
     {
       "id": "member-tablet-look-soft-cream-deck-57yavk",
-      "name": "Tablet Look \u2014 Soft Cream",
+      "name": "Tablet Look — Soft Cream",
       "url": "https://webermanapps.github.io/branding-djqmb410/decks/member-tablet-look-soft-cream-deck-57yavk/",
       "total": 10,
       "answered": 0,
@@ -6371,7 +6410,7 @@
       "status": "removed",
       "requested_at": "2026-11-05T22:28:00+07:00",
       "added": "2026-11-05T22:34:30+07:00",
-      "note": "Machan via UpKeep Develop Nov 5 ~10:28\u201310:30 PM ICT \u2014 Smart Upkeep tablet+computer optimization before app day. Phone left alone. All three apps, all pages. Decks only until he swipes then says implement. Prices $139/$209/$379; FAQs tab; no grass cutting.",
+      "note": "Machan via UpKeep Develop Nov 5 ~10:28–10:30 PM ICT — Smart Upkeep tablet+computer optimization before app day. Phone left alone. All three apps, all pages. Decks only until he swipes then says implement. Prices $139/$209/$379; FAQs tab; no grass cutting.",
       "removed_at": "2026-11-10T12:19:36+07:00",
       "removed_by": "Machan (scrapped older open decks, via Grok Bot)",
       "archived": true,
@@ -6386,7 +6425,7 @@
       "tag": "Max's Picks",
       "status": "removed",
       "added": "2026-11-05T13:36:44+07:00",
-      "note": "Machan Nov 5 2026 (UpKeep Develop) \u2014 price + scope remake: Essentials $139, Plus $209, Complete $379; Starting At $139/Month; Nov 5 service scope.",
+      "note": "Machan Nov 5 2026 (UpKeep Develop) — price + scope remake: Essentials $139, Plus $209, Complete $379; Starting At $139/Month; Nov 5 service scope.",
       "requested_at": "2026-11-05T13:36:44+07:00",
       "pinned": true,
       "new": true,
@@ -6407,7 +6446,7 @@
       "tag": "Max's Picks",
       "status": "removed",
       "added": "2026-11-05T13:36:44+07:00",
-      "note": "Machan Nov 5 2026 (UpKeep Develop) \u2014 price + scope remake: Essentials $139, Plus $209, Complete $379; Starting At $139/Month; Nov 5 service scope.",
+      "note": "Machan Nov 5 2026 (UpKeep Develop) — price + scope remake: Essentials $139, Plus $209, Complete $379; Starting At $139/Month; Nov 5 service scope.",
       "requested_at": "2026-11-05T13:36:44+07:00",
       "pinned": true,
       "new": true,
@@ -6428,7 +6467,7 @@
       "tag": "Max's Picks",
       "status": "removed",
       "added": "2026-11-05T13:36:44+07:00",
-      "note": "Machan Nov 5 2026 (UpKeep Develop) \u2014 price + scope remake: Essentials $139, Plus $209, Complete $379; Starting At $139/Month; Nov 5 service scope.",
+      "note": "Machan Nov 5 2026 (UpKeep Develop) — price + scope remake: Essentials $139, Plus $209, Complete $379; Starting At $139/Month; Nov 5 service scope.",
       "requested_at": "2026-11-05T13:36:44+07:00",
       "pinned": true,
       "new": true,
@@ -6464,7 +6503,7 @@
     },
     {
       "id": "a-la-carte-look-deck",
-      "name": "\u00c0 La Carte Look Deck",
+      "name": "À La Carte Look Deck",
       "url": "https://webermanapps.github.io/branding-djqmb410/decks/a-la-carte-look-deck/",
       "total": 7,
       "answered": 0,
@@ -6472,7 +6511,7 @@
       "status": "removed",
       "requested_at": "2026-11-13T16:18:00+07:00",
       "added": "2026-11-13T16:47:33+07:00",
-      "note": "Replaced by \u00c0 La Carte Warm Look Deck per Machan 8:43 PM (too green)",
+      "note": "Replaced by À La Carte Warm Look Deck per Machan 8:43 PM (too green)",
       "collapsible": true,
       "collapsed": true,
       "pinned": true,
@@ -6486,7 +6525,7 @@
     },
     {
       "id": "a-la-carte-rich-look-deck",
-      "name": "\u00c0 La Carte Rich Look Deck",
+      "name": "À La Carte Rich Look Deck",
       "url": "https://webermanapps.github.io/branding-djqmb410/decks/a-la-carte-rich-look-deck/",
       "total": 4,
       "answered": 0,
@@ -6494,7 +6533,7 @@
       "status": "removed",
       "requested_at": "2026-11-13T19:39:00+07:00",
       "added": "2026-11-13T19:54:36+07:00",
-      "note": "Replaced by \u00c0 La Carte Warm Look Deck; Rich used green icons/price pills, Machan rejected the green look 8:43 PM",
+      "note": "Replaced by À La Carte Warm Look Deck; Rich used green icons/price pills, Machan rejected the green look 8:43 PM",
       "collapsible": true,
       "collapsed": true,
       "pinned": false,
@@ -6503,7 +6542,7 @@
       "blurb": "4 cards, ready now, with Notes",
       "removed_at": "2026-11-13T21:09:25+07:00",
       "removed_from": "requested",
-      "removed_by": "Swatch (retire \u00c0 La Carte Rich Look Deck; replaced by \u00c0 La Carte Warm Look Deck)",
+      "removed_by": "Swatch (retire À La Carte Rich Look Deck; replaced by À La Carte Warm Look Deck)",
       "archived": true,
       "archive_note": "Deck files kept under decks/a-la-carte-rich-look-deck/ so it can be restored",
       "board": "branding-djqmb410#picks"
@@ -6520,7 +6559,7 @@
       "status": "cleared",
       "requested_at": "2026-10-27T15:09:30+07:00",
       "added": "2026-10-27T15:16:23+07:00",
-      "note": "Machan full deck redo Oct 27 ~3:06\u20133:09 PM ICT: remake member section decks from real phone screenshots, no device frames, distinct A/B, Machan Decides visible, Built by Machan.",
+      "note": "Machan full deck redo Oct 27 ~3:06–3:09 PM ICT: remake member section decks from real phone screenshots, no device frames, distinct A/B, Machan Decides visible, Built by Machan.",
       "cleared_at": "2026-10-27T15:34:45+07:00"
     },
     {
@@ -6533,7 +6572,7 @@
       "status": "cleared",
       "requested_at": "2026-10-27T15:09:29+07:00",
       "added": "2026-10-27T15:16:23+07:00",
-      "note": "Machan full deck redo Oct 27 ~3:06\u20133:09 PM ICT: remake member section decks from real phone screenshots, no device frames, distinct A/B, Machan Decides visible, Built by Machan.",
+      "note": "Machan full deck redo Oct 27 ~3:06–3:09 PM ICT: remake member section decks from real phone screenshots, no device frames, distinct A/B, Machan Decides visible, Built by Machan.",
       "cleared_at": "2026-10-27T15:34:45+07:00"
     },
     {
@@ -6546,7 +6585,7 @@
       "status": "cleared",
       "requested_at": "2026-10-27T15:09:28+07:00",
       "added": "2026-10-27T15:16:23+07:00",
-      "note": "Machan full deck redo Oct 27 ~3:06\u20133:09 PM ICT: remake member section decks from real phone screenshots, no device frames, distinct A/B, Machan Decides visible, Built by Machan.",
+      "note": "Machan full deck redo Oct 27 ~3:06–3:09 PM ICT: remake member section decks from real phone screenshots, no device frames, distinct A/B, Machan Decides visible, Built by Machan.",
       "cleared_at": "2026-10-27T15:34:45+07:00"
     },
     {
@@ -6559,7 +6598,7 @@
       "status": "cleared",
       "requested_at": "2026-10-27T15:09:27+07:00",
       "added": "2026-10-27T15:16:23+07:00",
-      "note": "Machan full deck redo Oct 27 ~3:06\u20133:09 PM ICT: remake member section decks from real phone screenshots, no device frames, distinct A/B, Machan Decides visible, Built by Machan.",
+      "note": "Machan full deck redo Oct 27 ~3:06–3:09 PM ICT: remake member section decks from real phone screenshots, no device frames, distinct A/B, Machan Decides visible, Built by Machan.",
       "cleared_at": "2026-10-27T15:34:45+07:00"
     },
     {
@@ -6572,7 +6611,7 @@
       "status": "cleared",
       "requested_at": "2026-10-27T15:09:26+07:00",
       "added": "2026-10-27T15:16:23+07:00",
-      "note": "Machan full deck redo Oct 27 ~3:06\u20133:09 PM ICT: remake member section decks from real phone screenshots, no device frames, distinct A/B, Machan Decides visible, Built by Machan.",
+      "note": "Machan full deck redo Oct 27 ~3:06–3:09 PM ICT: remake member section decks from real phone screenshots, no device frames, distinct A/B, Machan Decides visible, Built by Machan.",
       "cleared_at": "2026-10-27T15:34:45+07:00"
     },
     {
@@ -6585,7 +6624,7 @@
       "status": "cleared",
       "requested_at": "2026-10-27T15:09:25+07:00",
       "added": "2026-10-27T15:16:23+07:00",
-      "note": "Machan full deck redo Oct 27 ~3:06\u20133:09 PM ICT: remake member section decks from real phone screenshots, no device frames, distinct A/B, Machan Decides visible, Built by Machan.",
+      "note": "Machan full deck redo Oct 27 ~3:06–3:09 PM ICT: remake member section decks from real phone screenshots, no device frames, distinct A/B, Machan Decides visible, Built by Machan.",
       "cleared_at": "2026-10-27T15:34:45+07:00"
     },
     {
@@ -6598,7 +6637,7 @@
       "status": "cleared",
       "requested_at": "2026-10-27T15:09:24+07:00",
       "added": "2026-10-27T15:16:23+07:00",
-      "note": "Machan full deck redo Oct 27 ~3:06\u20133:09 PM ICT: remake member section decks from real phone screenshots, no device frames, distinct A/B, Machan Decides visible, Built by Machan.",
+      "note": "Machan full deck redo Oct 27 ~3:06–3:09 PM ICT: remake member section decks from real phone screenshots, no device frames, distinct A/B, Machan Decides visible, Built by Machan.",
       "cleared_at": "2026-10-27T15:34:45+07:00"
     },
     {
@@ -6611,7 +6650,7 @@
       "status": "cleared",
       "requested_at": "2026-10-27T15:09:23+07:00",
       "added": "2026-10-27T15:16:23+07:00",
-      "note": "Machan full deck redo Oct 27 ~3:06\u20133:09 PM ICT: remake member section decks from real phone screenshots, no device frames, distinct A/B, Machan Decides visible, Built by Machan.",
+      "note": "Machan full deck redo Oct 27 ~3:06–3:09 PM ICT: remake member section decks from real phone screenshots, no device frames, distinct A/B, Machan Decides visible, Built by Machan.",
       "cleared_at": "2026-10-27T15:34:45+07:00"
     },
     {
@@ -6741,7 +6780,7 @@
       "status": "cleared",
       "requested_at": "2026-10-27T16:15:00+07:00",
       "added": "2026-10-27T16:16:23+07:00",
-      "note": "Machan via UpKeep Develop Oct 27 ~4:15 PM ICT \u2014 edge-safe crop fix: full-bleed phone UI, no clipped words/pills.",
+      "note": "Machan via UpKeep Develop Oct 27 ~4:15 PM ICT — edge-safe crop fix: full-bleed phone UI, no clipped words/pills.",
       "cleared_at": "2026-10-27T17:22:13+07:00"
     },
     {
@@ -6754,7 +6793,7 @@
       "status": "cleared",
       "requested_at": "2026-10-27T16:15:00+07:00",
       "added": "2026-10-27T16:16:23+07:00",
-      "note": "Machan via UpKeep Develop Oct 27 ~4:15 PM ICT \u2014 edge-safe crop fix: full-bleed phone UI, no clipped words/pills.",
+      "note": "Machan via UpKeep Develop Oct 27 ~4:15 PM ICT — edge-safe crop fix: full-bleed phone UI, no clipped words/pills.",
       "cleared_at": "2026-10-27T17:22:13+07:00"
     },
     {
@@ -6767,7 +6806,7 @@
       "status": "cleared",
       "requested_at": "2026-10-27T16:15:00+07:00",
       "added": "2026-10-27T16:16:23+07:00",
-      "note": "Machan via UpKeep Develop Oct 27 ~4:15 PM ICT \u2014 edge-safe crop fix: full-bleed phone UI, no clipped words/pills.",
+      "note": "Machan via UpKeep Develop Oct 27 ~4:15 PM ICT — edge-safe crop fix: full-bleed phone UI, no clipped words/pills.",
       "cleared_at": "2026-10-27T17:22:13+07:00"
     },
     {
@@ -6780,7 +6819,7 @@
       "status": "cleared",
       "requested_at": "2026-10-27T16:15:00+07:00",
       "added": "2026-10-27T16:16:23+07:00",
-      "note": "Machan via UpKeep Develop Oct 27 ~4:15 PM ICT \u2014 edge-safe crop fix: full-bleed phone UI, no clipped words/pills.",
+      "note": "Machan via UpKeep Develop Oct 27 ~4:15 PM ICT — edge-safe crop fix: full-bleed phone UI, no clipped words/pills.",
       "cleared_at": "2026-10-27T17:22:13+07:00"
     },
     {
@@ -6832,7 +6871,7 @@
       "status": "cleared_for_swipe_lock_1028",
       "requested_at": "2026-10-28T12:53:00+07:00",
       "added": "2026-10-28T12:58:28+07:00",
-      "note": "Machan via UpKeep Develop Oct 28 ~12:53 PM ICT \u2014 Member final-lock phone layout (smaller hero, house scooted up / less sky, no reschedule in hero; Next Visit has no tech name \u2014 add-on ~12:54 PM ICT). Plan/Reports/Chat/footer/dock kept. Decks only until he says implement.",
+      "note": "Machan via UpKeep Develop Oct 28 ~12:53 PM ICT — Member final-lock phone layout (smaller hero, house scooted up / less sky, no reschedule in hero; Next Visit has no tech name — add-on ~12:54 PM ICT). Plan/Reports/Chat/footer/dock kept. Decks only until he says implement.",
       "cleared_at": "2026-10-28T13:12:47+07:00"
     },
     {
@@ -6844,7 +6883,7 @@
       "tag": "Max's Picks",
       "status": "cleared_for_swipe_lock_1028",
       "added": "2026-10-28T12:58:28+07:00",
-      "note": "Machan via UpKeep Develop Oct 28 ~12:53 PM ICT \u2014 Member final-lock phone layout (smaller hero, house scooted up / less sky, no reschedule in hero; Next Visit has no tech name \u2014 add-on ~12:54 PM ICT). Plan/Reports/Chat/footer/dock kept. Decks only until he says implement.",
+      "note": "Machan via UpKeep Develop Oct 28 ~12:53 PM ICT — Member final-lock phone layout (smaller hero, house scooted up / less sky, no reschedule in hero; Next Visit has no tech name — add-on ~12:54 PM ICT). Plan/Reports/Chat/footer/dock kept. Decks only until he says implement.",
       "requested_at": "2026-10-28T12:53:00+07:00",
       "pinned": true,
       "new": true,
@@ -6862,7 +6901,7 @@
       "tag": "Max's Picks",
       "status": "cleared_for_swipe_lock_1028",
       "added": "2026-10-28T12:51:22+07:00",
-      "note": "Machan via UpKeep Develop Oct 28 ~12:44 PM ICT \u2014 NEW Tech app phone layout structure (Jordan Hale mock hero; Next Session expandable; Vans/Schedule/HR dropdowns). Decks only until he says implement. Distinct rendered phone mockups.",
+      "note": "Machan via UpKeep Develop Oct 28 ~12:44 PM ICT — NEW Tech app phone layout structure (Jordan Hale mock hero; Next Session expandable; Vans/Schedule/HR dropdowns). Decks only until he says implement. Distinct rendered phone mockups.",
       "requested_at": "2026-10-28T12:44:00+07:00",
       "pinned": true,
       "new": true,
@@ -6880,7 +6919,7 @@
       "tag": "Max's Picks",
       "status": "cleared_for_swipe_lock_1028",
       "added": "2026-10-28T12:51:22+07:00",
-      "note": "Machan via UpKeep Develop Oct 28 ~12:44 PM ICT \u2014 NEW Tech app phone layout structure (Jordan Hale mock hero; Next Session expandable; Vans/Schedule/HR dropdowns). Decks only until he says implement. Distinct rendered phone mockups.",
+      "note": "Machan via UpKeep Develop Oct 28 ~12:44 PM ICT — NEW Tech app phone layout structure (Jordan Hale mock hero; Next Session expandable; Vans/Schedule/HR dropdowns). Decks only until he says implement. Distinct rendered phone mockups.",
       "requested_at": "2026-10-28T12:44:00+07:00",
       "pinned": true,
       "new": true,
@@ -6898,7 +6937,7 @@
       "tag": "Max's Picks",
       "status": "cleared_for_swipe_lock_1028",
       "added": "2026-10-27T22:00:24+07:00",
-      "note": "Machan via UpKeep Develop Oct 27 9:51 PM ICT \u2014 next phone-only flows.",
+      "note": "Machan via UpKeep Develop Oct 27 9:51 PM ICT — next phone-only flows.",
       "requested_at": "2026-10-27T21:55:00+07:00",
       "cleared_at": "2026-10-28T13:12:47+07:00"
     },
@@ -6911,13 +6950,13 @@
       "tag": "Max's Picks",
       "status": "cleared_for_swipe_lock_1028",
       "added": "2026-10-27T22:00:24+07:00",
-      "note": "Machan via UpKeep Develop Oct 27 9:51 PM ICT \u2014 next phone-only flows.",
+      "note": "Machan via UpKeep Develop Oct 27 9:51 PM ICT — next phone-only flows.",
       "requested_at": "2026-10-27T21:54:57+07:00",
       "cleared_at": "2026-10-28T13:12:47+07:00"
     },
     {
       "id": "weberman-shaping-loft-engawa-deck-o1o7fe",
-      "name": "Shaping \u2014 Loft & Engawa",
+      "name": "Shaping — Loft & Engawa",
       "url": "https://webermanapps.github.io/branding-djqmb410/decks/weberman-shaping-loft-engawa-deck-o1o7fe/",
       "total": 10,
       "answered": 0,
@@ -6939,14 +6978,14 @@
       "status": "done",
       "requested_at": "2026-10-27T21:54:54+07:00",
       "added": "2026-10-27T21:54:55+07:00",
-      "note": "Machan Oct 27 Medium remake under publish gate \u2014 unique visuals, edge-safe crops. | catch-up logged 2026-10-28; Start depot\u2192slide\u2192map; see results/2026-10-28-upkeep-catchup.md",
+      "note": "Machan Oct 27 Medium remake under publish gate — unique visuals, edge-safe crops. | catch-up logged 2026-10-28; Start depot→slide→map; see results/2026-10-28-upkeep-catchup.md",
       "done_at": "2026-10-28T14:54:35+07:00",
       "cleared_at": "2026-11-02T04:05:08+07:00",
       "cleared_note": "5-day auto clear"
     },
     {
       "id": "household-rainy-day-kit-chiang-mai-deck-8ixe50",
-      "name": "Rainy-Day Kit \u2014 Chiang Mai",
+      "name": "Rainy-Day Kit — Chiang Mai",
       "url": "https://webermanapps.github.io/branding-djqmb410/decks/household-rainy-day-kit-chiang-mai-deck-8ixe50/",
       "total": 10,
       "answered": 10,
@@ -6954,7 +6993,7 @@
       "status": "done",
       "requested_at": "2026-10-27T15:39:15+07:00",
       "added": "2026-10-27T15:39:33+07:00",
-      "note": "Machan Oct 27 ~3:30 ICT continue Household: Maple Play & Learning, Rainy-Day Kit Chiang Mai, Day Trips Chiang Mai. Agent=household. Schedule Setup already live \u2014 not rebuilt.",
+      "note": "Machan Oct 27 ~3:30 ICT continue Household: Maple Play & Learning, Rainy-Day Kit Chiang Mai, Day Trips Chiang Mai. Agent=household. Schedule Setup already live — not rebuilt.",
       "done_at": "2026-10-27T16:01:27+07:00",
       "cleared_at": "2026-11-02T04:05:08+07:00",
       "cleared_note": "5-day auto clear"
@@ -7839,7 +7878,7 @@
       "made": "2026-10-21",
       "agent": "branding",
       "blurb": "8 cards, ready now, how The Wandering Persimmon looks when shared, with Notes",
-      "note": "Machan vs fireside preview, title wording, gold frame vs full-bleed, Machan vs \u5de5 T icon, Machan vs leaf favicon, cream vs scene, desktop shortcut vs saved page, sepia vs colour.",
+      "note": "Machan vs fireside preview, title wording, gold frame vs full-bleed, Machan vs 工 T icon, Machan vs leaf favicon, cream vs scene, desktop shortcut vs saved page, sepia vs colour.",
       "done_at": "2026-10-21T20:04:52+07:00",
       "skipped": [
         "08"
@@ -7867,7 +7906,7 @@
     },
     {
       "id": "kanji-t-deck-2",
-      "name": "Kanji T Deck 2: Carved Gold \u5de5",
+      "name": "Kanji T Deck 2: Carved Gold 工",
       "url": "https://webermanapps.github.io/branding-djqmb410/decks/kanji-t-deck-2-crv5gd/",
       "total": 7,
       "answered": 5,
@@ -7877,7 +7916,7 @@
       "added": "2026-10-21T14:42:00+07:00",
       "made": "2026-10-21",
       "agent": "branding",
-      "blurb": "7 cards, ready now, your carved gold \u5de5 T refined, vector renders, with Notes",
+      "blurb": "7 cards, ready now, your carved gold 工 T refined, vector renders, with Notes",
       "note": "Gold edge vs gilded, leaf spot, carve depth, base width, stroke speed, title weight, wood vs crisp digital in the new world.",
       "done_at": "2026-10-21T18:36:42+07:00",
       "skipped": [
@@ -7916,8 +7955,8 @@
       "added": "2026-10-21T13:55:00+07:00",
       "made": "2026-10-21",
       "agent": "branding",
-      "blurb": "8 cards, ready now, your \u5de5 as the storybook T, crisp vector renders, with Notes",
-      "note": "\u5de5 as the drop-cap T: how much \u5de5 shows, weight, ink vs gold, persimmon leaf, carved wood vs digital, framed vs free, stroke-by-stroke vs fade, placement with the title.",
+      "blurb": "8 cards, ready now, your 工 as the storybook T, crisp vector renders, with Notes",
+      "note": "工 as the drop-cap T: how much 工 shows, weight, ink vs gold, persimmon leaf, carved wood vs digital, framed vs free, stroke-by-stroke vs fade, placement with the title.",
       "cleared_at": "2026-11-02T04:05:08+07:00",
       "cleared_note": "5-day auto clear"
     },
@@ -8474,7 +8513,7 @@
       "status": "done",
       "requested_at": "2026-10-20T01:03:34+07:00",
       "added": "2026-10-20T01:03:37+07:00",
-      "note": "Nightly Reset Oct 20 2026, fun branding: video is the movie, carousel is the book (First Post + Story Page notes); \u771f\u5de5\u7d20 moment, pitch-deck arrows redesigned.",
+      "note": "Nightly Reset Oct 20 2026, fun branding: video is the movie, carousel is the book (First Post + Story Page notes); 真工素 moment, pitch-deck arrows redesigned.",
       "done_at": "2026-10-20T12:16:34+07:00",
       "made": "2026-10-20",
       "cleared_at": "2026-11-02T04:05:08+07:00",
@@ -9506,7 +9545,7 @@
       "status": "open",
       "requested_at": "2026-10-28T21:30:00+07:00",
       "added": "2026-10-28T21:39:31+07:00",
-      "note": "Machan via UpKeep Develop Oct 28 ~9:30 PM ICT \u2014 post-publish improvement decks after uk11h publish done. CC appearance is the STAR: richer Shell Alternatives + Light Dashboard decks ADD beside open Color Tone 7bj9b4 + Appearance b54c65 (not wiped). Light/warm/parchment/slate/all-cream contenders vs current dark. Member+Tech function/visual still ship. Do NOT clear Marketing 18vb3b or Tools 9o9eqp.",
+      "note": "Machan via UpKeep Develop Oct 28 ~9:30 PM ICT — post-publish improvement decks after uk11h publish done. CC appearance is the STAR: richer Shell Alternatives + Light Dashboard decks ADD beside open Color Tone 7bj9b4 + Appearance b54c65 (not wiped). Light/warm/parchment/slate/all-cream contenders vs current dark. Member+Tech function/visual still ship. Do NOT clear Marketing 18vb3b or Tools 9o9eqp.",
       "cleared_at": "2026-11-03T04:09:17+07:00",
       "cleared_note": "5-day auto clear"
     },
@@ -9520,7 +9559,7 @@
       "status": "open",
       "requested_at": "2026-10-28T21:12:00+07:00",
       "added": "2026-10-28T21:20:17+07:00",
-      "note": "Machan via UpKeep Develop Oct 28 ~9:12 PM ICT \u2014 Tools & Equipment TILE CONTENT remake: per-van blocks (Van #1 / #2 / #3 + Tech Dash) + At the Shop, separate from van lows. No CC header-level Needs Machan (Needs stays per-section tile only). Six CC section tiles must fit a MacBook. Supersedes 9ilqo3. Fixed dark shell + cream tiles.",
+      "note": "Machan via UpKeep Develop Oct 28 ~9:12 PM ICT — Tools & Equipment TILE CONTENT remake: per-van blocks (Van #1 / #2 / #3 + Tech Dash) + At the Shop, separate from van lows. No CC header-level Needs Machan (Needs stays per-section tile only). Six CC section tiles must fit a MacBook. Supersedes 9ilqo3. Fixed dark shell + cream tiles.",
       "cleared_at": "2026-11-03T04:09:17+07:00",
       "cleared_note": "5-day auto clear"
     },
@@ -9534,7 +9573,7 @@
       "status": "open",
       "requested_at": "2026-10-28T20:30:00+07:00",
       "added": "2026-10-28T20:43:42+07:00",
-      "note": "Machan via UpKeep Develop Oct 28 evening ICT \u2014 Command Center section TILE CONTENT / info hierarchy (Members, Technicians, Scheduling, Tools & Equipment, Marketing, Ping Log). Glance-only; Ping Log expandable; Marketing summary-only (dashboard later). Separate from Color Tone + Appearance. Fixed dark shell + cream tiles.",
+      "note": "Machan via UpKeep Develop Oct 28 evening ICT — Command Center section TILE CONTENT / info hierarchy (Members, Technicians, Scheduling, Tools & Equipment, Marketing, Ping Log). Glance-only; Ping Log expandable; Marketing summary-only (dashboard later). Separate from Color Tone + Appearance. Fixed dark shell + cream tiles.",
       "cleared_at": "2026-11-03T04:09:17+07:00",
       "cleared_note": "5-day auto clear"
     },
@@ -9548,7 +9587,7 @@
       "status": "open",
       "requested_at": "2026-10-28T20:30:00+07:00",
       "added": "2026-10-28T20:40:47+07:00",
-      "note": "Machan via UpKeep Develop Oct 28 evening ICT \u2014 Command Center COLOR TONE + GENERAL APPEARANCE only. Layout fixed (uk11g: Members, Technicians, Scheduling, Tools & Equipment, Marketing, Ping Log). Dark shell + cream tiles. Do NOT redesign layout.",
+      "note": "Machan via UpKeep Develop Oct 28 evening ICT — Command Center COLOR TONE + GENERAL APPEARANCE only. Layout fixed (uk11g: Members, Technicians, Scheduling, Tools & Equipment, Marketing, Ping Log). Dark shell + cream tiles. Do NOT redesign layout.",
       "cleared_at": "2026-11-03T04:09:17+07:00",
       "cleared_note": "5-day auto clear"
     },
@@ -9562,7 +9601,7 @@
       "status": "open",
       "requested_at": "2026-10-28T20:30:00+07:00",
       "added": "2026-10-28T20:40:47+07:00",
-      "note": "Machan via UpKeep Develop Oct 28 evening ICT \u2014 Command Center COLOR TONE + GENERAL APPEARANCE only. Layout fixed (uk11g: Members, Technicians, Scheduling, Tools & Equipment, Marketing, Ping Log). Dark shell + cream tiles. Do NOT redesign layout.",
+      "note": "Machan via UpKeep Develop Oct 28 evening ICT — Command Center COLOR TONE + GENERAL APPEARANCE only. Layout fixed (uk11g: Members, Technicians, Scheduling, Tools & Equipment, Marketing, Ping Log). Dark shell + cream tiles. Do NOT redesign layout.",
       "cleared_at": "2026-11-03T04:09:17+07:00",
       "cleared_note": "5-day auto clear"
     },
@@ -9576,7 +9615,7 @@
       "status": "open",
       "requested_at": "2026-10-28T14:34:17+07:00",
       "added": "2026-10-28T14:34:18+07:00",
-      "note": "Machan Oct 28 ~2:30 PM ICT \u2014 NEW house art / decor style swipe for couple later. submit_agent household. Not architecture, not UpKeep.",
+      "note": "Machan Oct 28 ~2:30 PM ICT — NEW house art / decor style swipe for couple later. submit_agent household. Not architecture, not UpKeep.",
       "cleared_at": "2026-11-03T04:09:17+07:00",
       "cleared_note": "5-day auto clear"
     },
@@ -9590,7 +9629,7 @@
       "status": "done",
       "requested_at": "2026-10-28T21:30:00+07:00",
       "added": "2026-10-28T21:39:31+07:00",
-      "note": "Machan via UpKeep Develop Oct 28 ~9:30 PM ICT \u2014 post-publish improvement decks after uk11h publish done. CC appearance is the STAR: richer Shell Alternatives + Light Dashboard decks ADD beside open Color Tone 7bj9b4 + Appearance b54c65 (not wiped). Light/warm/parchment/slate/all-cream contenders vs current dark. Member+Tech function/visual still ship. Do NOT clear Marketing 18vb3b or Tools 9o9eqp.",
+      "note": "Machan via UpKeep Develop Oct 28 ~9:30 PM ICT — post-publish improvement decks after uk11h publish done. CC appearance is the STAR: richer Shell Alternatives + Light Dashboard decks ADD beside open Color Tone 7bj9b4 + Appearance b54c65 (not wiped). Light/warm/parchment/slate/all-cream contenders vs current dark. Member+Tech function/visual still ship. Do NOT clear Marketing 18vb3b or Tools 9o9eqp.",
       "done_at": "2026-10-28T21:52:23+07:00",
       "cleared_at": "2026-11-03T04:09:17+07:00",
       "cleared_note": "5-day auto clear"
@@ -9605,7 +9644,7 @@
       "status": "done",
       "requested_at": "2026-10-28T21:30:00+07:00",
       "added": "2026-10-28T21:39:31+07:00",
-      "note": "Machan via UpKeep Develop Oct 28 ~9:30 PM ICT \u2014 post-publish improvement decks after uk11h publish done. CC appearance is the STAR: richer Shell Alternatives + Light Dashboard decks ADD beside open Color Tone 7bj9b4 + Appearance b54c65 (not wiped). Light/warm/parchment/slate/all-cream contenders vs current dark. Member+Tech function/visual still ship. Do NOT clear Marketing 18vb3b or Tools 9o9eqp.",
+      "note": "Machan via UpKeep Develop Oct 28 ~9:30 PM ICT — post-publish improvement decks after uk11h publish done. CC appearance is the STAR: richer Shell Alternatives + Light Dashboard decks ADD beside open Color Tone 7bj9b4 + Appearance b54c65 (not wiped). Light/warm/parchment/slate/all-cream contenders vs current dark. Member+Tech function/visual still ship. Do NOT clear Marketing 18vb3b or Tools 9o9eqp.",
       "done_at": "2026-10-28T22:09:57+07:00",
       "cleared_at": "2026-11-03T04:09:17+07:00",
       "cleared_note": "5-day auto clear"
@@ -9620,7 +9659,7 @@
       "status": "done",
       "requested_at": "2026-10-28T21:30:00+07:00",
       "added": "2026-10-28T21:39:30+07:00",
-      "note": "Machan via UpKeep Develop Oct 28 ~9:30 PM ICT \u2014 post-publish improvement decks after uk11h publish done. CC appearance is the STAR: richer Shell Alternatives + Light Dashboard decks ADD beside open Color Tone 7bj9b4 + Appearance b54c65 (not wiped). Light/warm/parchment/slate/all-cream contenders vs current dark. Member+Tech function/visual still ship. Do NOT clear Marketing 18vb3b or Tools 9o9eqp.",
+      "note": "Machan via UpKeep Develop Oct 28 ~9:30 PM ICT — post-publish improvement decks after uk11h publish done. CC appearance is the STAR: richer Shell Alternatives + Light Dashboard decks ADD beside open Color Tone 7bj9b4 + Appearance b54c65 (not wiped). Light/warm/parchment/slate/all-cream contenders vs current dark. Member+Tech function/visual still ship. Do NOT clear Marketing 18vb3b or Tools 9o9eqp.",
       "done_at": "2026-10-28T21:54:56+07:00",
       "cleared_at": "2026-11-03T04:09:17+07:00",
       "cleared_note": "5-day auto clear"
@@ -9635,7 +9674,7 @@
       "status": "done",
       "requested_at": "2026-10-28T21:30:00+07:00",
       "added": "2026-10-28T21:39:30+07:00",
-      "note": "Machan via UpKeep Develop Oct 28 ~9:30 PM ICT \u2014 post-publish improvement decks after uk11h publish done. CC appearance is the STAR: richer Shell Alternatives + Light Dashboard decks ADD beside open Color Tone 7bj9b4 + Appearance b54c65 (not wiped). Light/warm/parchment/slate/all-cream contenders vs current dark. Member+Tech function/visual still ship. Do NOT clear Marketing 18vb3b or Tools 9o9eqp.",
+      "note": "Machan via UpKeep Develop Oct 28 ~9:30 PM ICT — post-publish improvement decks after uk11h publish done. CC appearance is the STAR: richer Shell Alternatives + Light Dashboard decks ADD beside open Color Tone 7bj9b4 + Appearance b54c65 (not wiped). Light/warm/parchment/slate/all-cream contenders vs current dark. Member+Tech function/visual still ship. Do NOT clear Marketing 18vb3b or Tools 9o9eqp.",
       "done_at": "2026-10-28T22:06:40+07:00",
       "cleared_at": "2026-11-03T04:09:17+07:00",
       "cleared_note": "5-day auto clear"
@@ -9650,7 +9689,7 @@
       "status": "done",
       "requested_at": "2026-10-28T21:30:00+07:00",
       "added": "2026-10-28T21:39:30+07:00",
-      "note": "Machan via UpKeep Develop Oct 28 ~9:30 PM ICT \u2014 post-publish improvement decks after uk11h publish done. CC appearance is the STAR: richer Shell Alternatives + Light Dashboard decks ADD beside open Color Tone 7bj9b4 + Appearance b54c65 (not wiped). Light/warm/parchment/slate/all-cream contenders vs current dark. Member+Tech function/visual still ship. Do NOT clear Marketing 18vb3b or Tools 9o9eqp.",
+      "note": "Machan via UpKeep Develop Oct 28 ~9:30 PM ICT — post-publish improvement decks after uk11h publish done. CC appearance is the STAR: richer Shell Alternatives + Light Dashboard decks ADD beside open Color Tone 7bj9b4 + Appearance b54c65 (not wiped). Light/warm/parchment/slate/all-cream contenders vs current dark. Member+Tech function/visual still ship. Do NOT clear Marketing 18vb3b or Tools 9o9eqp.",
       "done_at": "2026-10-28T22:03:58+07:00",
       "cleared_at": "2026-11-03T04:09:17+07:00",
       "cleared_note": "5-day auto clear"
@@ -9665,7 +9704,7 @@
       "status": "done",
       "requested_at": "2026-10-28T21:30:00+07:00",
       "added": "2026-10-28T21:39:30+07:00",
-      "note": "Machan via UpKeep Develop Oct 28 ~9:30 PM ICT \u2014 post-publish improvement decks after uk11h publish done. CC appearance is the STAR: richer Shell Alternatives + Light Dashboard decks ADD beside open Color Tone 7bj9b4 + Appearance b54c65 (not wiped). Light/warm/parchment/slate/all-cream contenders vs current dark. Member+Tech function/visual still ship. Do NOT clear Marketing 18vb3b or Tools 9o9eqp.",
+      "note": "Machan via UpKeep Develop Oct 28 ~9:30 PM ICT — post-publish improvement decks after uk11h publish done. CC appearance is the STAR: richer Shell Alternatives + Light Dashboard decks ADD beside open Color Tone 7bj9b4 + Appearance b54c65 (not wiped). Light/warm/parchment/slate/all-cream contenders vs current dark. Member+Tech function/visual still ship. Do NOT clear Marketing 18vb3b or Tools 9o9eqp.",
       "done_at": "2026-10-28T21:58:58+07:00",
       "cleared_at": "2026-11-03T04:09:17+07:00",
       "cleared_note": "5-day auto clear"
@@ -9680,7 +9719,7 @@
       "status": "done",
       "requested_at": "2026-10-28T21:30:00+07:00",
       "added": "2026-10-28T21:39:30+07:00",
-      "note": "Machan via UpKeep Develop Oct 28 ~9:30 PM ICT \u2014 post-publish improvement decks after uk11h publish done. CC appearance is the STAR: richer Shell Alternatives + Light Dashboard decks ADD beside open Color Tone 7bj9b4 + Appearance b54c65 (not wiped). Light/warm/parchment/slate/all-cream contenders vs current dark. Member+Tech function/visual still ship. Do NOT clear Marketing 18vb3b or Tools 9o9eqp.",
+      "note": "Machan via UpKeep Develop Oct 28 ~9:30 PM ICT — post-publish improvement decks after uk11h publish done. CC appearance is the STAR: richer Shell Alternatives + Light Dashboard decks ADD beside open Color Tone 7bj9b4 + Appearance b54c65 (not wiped). Light/warm/parchment/slate/all-cream contenders vs current dark. Member+Tech function/visual still ship. Do NOT clear Marketing 18vb3b or Tools 9o9eqp.",
       "done_at": "2026-10-28T22:02:19+07:00",
       "cleared_at": "2026-11-03T04:09:17+07:00",
       "cleared_note": "5-day auto clear"
@@ -9695,7 +9734,7 @@
       "status": "done",
       "requested_at": "2026-10-28T20:30:00+07:00",
       "added": "2026-10-28T20:43:42+07:00",
-      "note": "Machan via UpKeep Develop Oct 28 evening ICT \u2014 Command Center section TILE CONTENT / info hierarchy (Members, Technicians, Scheduling, Tools & Equipment, Marketing, Ping Log). Glance-only; Ping Log expandable; Marketing summary-only (dashboard later). Separate from Color Tone + Appearance. Fixed dark shell + cream tiles.",
+      "note": "Machan via UpKeep Develop Oct 28 evening ICT — Command Center section TILE CONTENT / info hierarchy (Members, Technicians, Scheduling, Tools & Equipment, Marketing, Ping Log). Glance-only; Ping Log expandable; Marketing summary-only (dashboard later). Separate from Color Tone + Appearance. Fixed dark shell + cream tiles.",
       "done_at": "2026-10-28T21:06:56+07:00",
       "cleared_at": "2026-11-03T04:09:17+07:00",
       "cleared_note": "5-day auto clear"
@@ -9710,7 +9749,7 @@
       "status": "done",
       "requested_at": "2026-10-28T20:30:00+07:00",
       "added": "2026-10-28T20:43:42+07:00",
-      "note": "Machan via UpKeep Develop Oct 28 evening ICT \u2014 Command Center section TILE CONTENT / info hierarchy (Members, Technicians, Scheduling, Tools & Equipment, Marketing, Ping Log). Glance-only; Ping Log expandable; Marketing summary-only (dashboard later). Separate from Color Tone + Appearance. Fixed dark shell + cream tiles.",
+      "note": "Machan via UpKeep Develop Oct 28 evening ICT — Command Center section TILE CONTENT / info hierarchy (Members, Technicians, Scheduling, Tools & Equipment, Marketing, Ping Log). Glance-only; Ping Log expandable; Marketing summary-only (dashboard later). Separate from Color Tone + Appearance. Fixed dark shell + cream tiles.",
       "done_at": "2026-10-28T21:08:46+07:00",
       "cleared_at": "2026-11-03T04:09:17+07:00",
       "cleared_note": "5-day auto clear"
@@ -9725,7 +9764,7 @@
       "status": "done",
       "requested_at": "2026-10-28T20:30:00+07:00",
       "added": "2026-10-28T20:43:42+07:00",
-      "note": "Machan via UpKeep Develop Oct 28 evening ICT \u2014 Command Center section TILE CONTENT / info hierarchy (Members, Technicians, Scheduling, Tools & Equipment, Marketing, Ping Log). Glance-only; Ping Log expandable; Marketing summary-only (dashboard later). Separate from Color Tone + Appearance. Fixed dark shell + cream tiles.",
+      "note": "Machan via UpKeep Develop Oct 28 evening ICT — Command Center section TILE CONTENT / info hierarchy (Members, Technicians, Scheduling, Tools & Equipment, Marketing, Ping Log). Glance-only; Ping Log expandable; Marketing summary-only (dashboard later). Separate from Color Tone + Appearance. Fixed dark shell + cream tiles.",
       "done_at": "2026-10-28T21:10:30+07:00",
       "cleared_at": "2026-11-03T04:09:17+07:00",
       "cleared_note": "5-day auto clear"
@@ -9740,7 +9779,7 @@
       "status": "done",
       "requested_at": "2026-10-28T20:30:00+07:00",
       "added": "2026-10-28T20:43:42+07:00",
-      "note": "Machan via UpKeep Develop Oct 28 evening ICT \u2014 Command Center section TILE CONTENT / info hierarchy (Members, Technicians, Scheduling, Tools & Equipment, Marketing, Ping Log). Glance-only; Ping Log expandable; Marketing summary-only (dashboard later). Separate from Color Tone + Appearance. Fixed dark shell + cream tiles.",
+      "note": "Machan via UpKeep Develop Oct 28 evening ICT — Command Center section TILE CONTENT / info hierarchy (Members, Technicians, Scheduling, Tools & Equipment, Marketing, Ping Log). Glance-only; Ping Log expandable; Marketing summary-only (dashboard later). Separate from Color Tone + Appearance. Fixed dark shell + cream tiles.",
       "done_at": "2026-10-28T21:14:14+07:00",
       "cleared_at": "2026-11-03T04:09:17+07:00",
       "cleared_note": "5-day auto clear"
@@ -9755,7 +9794,7 @@
       "status": "done",
       "requested_at": "2026-10-28T19:53:00+07:00",
       "added": "2026-10-28T20:00:24+07:00",
-      "note": "Machan via UpKeep Develop Oct 28 ~7:53 PM ICT \u2014 Member appearance polish (Next Visit Look, Your Plan Look, Account Menu). Taste/appearance only; no app bake. No tech personal names. Account Menu add-on: avatar dropdown = Profile & Account Information + Log Out only.",
+      "note": "Machan via UpKeep Develop Oct 28 ~7:53 PM ICT — Member appearance polish (Next Visit Look, Your Plan Look, Account Menu). Taste/appearance only; no app bake. No tech personal names. Account Menu add-on: avatar dropdown = Profile & Account Information + Log Out only.",
       "done_at": "2026-10-28T20:20:00+07:00",
       "cleared_at": "2026-11-03T04:09:17+07:00",
       "cleared_note": "5-day auto clear"
@@ -9770,7 +9809,7 @@
       "status": "done",
       "requested_at": "2026-10-28T19:53:00+07:00",
       "added": "2026-10-28T20:00:24+07:00",
-      "note": "Machan via UpKeep Develop Oct 28 ~7:53 PM ICT \u2014 Member appearance polish (Next Visit Look, Your Plan Look, Account Menu). Taste/appearance only; no app bake. No tech personal names. Account Menu add-on: avatar dropdown = Profile & Account Information + Log Out only.",
+      "note": "Machan via UpKeep Develop Oct 28 ~7:53 PM ICT — Member appearance polish (Next Visit Look, Your Plan Look, Account Menu). Taste/appearance only; no app bake. No tech personal names. Account Menu add-on: avatar dropdown = Profile & Account Information + Log Out only.",
       "done_at": "2026-10-28T20:21:00+07:00",
       "cleared_at": "2026-11-03T04:09:17+07:00",
       "cleared_note": "5-day auto clear"
@@ -9785,7 +9824,7 @@
       "status": "done",
       "requested_at": "2026-10-28T19:53:00+07:00",
       "added": "2026-10-28T20:00:24+07:00",
-      "note": "Machan via UpKeep Develop Oct 28 ~7:53 PM ICT \u2014 Member appearance polish (Next Visit Look, Your Plan Look, Account Menu). Taste/appearance only; no app bake. No tech personal names. Account Menu add-on: avatar dropdown = Profile & Account Information + Log Out only.",
+      "note": "Machan via UpKeep Develop Oct 28 ~7:53 PM ICT — Member appearance polish (Next Visit Look, Your Plan Look, Account Menu). Taste/appearance only; no app bake. No tech personal names. Account Menu add-on: avatar dropdown = Profile & Account Information + Log Out only.",
       "done_at": "2026-10-28T20:22:00+07:00",
       "cleared_at": "2026-11-03T04:09:17+07:00",
       "cleared_note": "5-day auto clear"
@@ -9800,7 +9839,7 @@
       "status": "done",
       "requested_at": "2026-10-29T14:47:00+07:00",
       "added": "2026-10-29T14:52:45+07:00",
-      "note": "Machan via UpKeep Develop Oct 29 2026 \u2014 QR code instead of phone (Van Wrap Final Details note): placement, driver side, size, style. | 5-day auto clear",
+      "note": "Machan via UpKeep Develop Oct 29 2026 — QR code instead of phone (Van Wrap Final Details note): placement, driver side, size, style. | 5-day auto clear",
       "done_at": "2026-10-30T16:22:57+07:00",
       "cleared_at": "2026-11-04T04:01:11+07:00"
     },
@@ -9814,7 +9853,7 @@
       "status": "done",
       "requested_at": "2026-10-29T14:37:00+07:00",
       "added": "2026-10-29T14:41:38+07:00",
-      "note": "Machan via UpKeep Develop Oct 29 2026 \u2014 follow-up on the 3 Machan Decides van wrap cards (passenger side, phone size, web height). Phone (555) 000-0000 placeholder. | 5-day auto clear",
+      "note": "Machan via UpKeep Develop Oct 29 2026 — follow-up on the 3 Machan Decides van wrap cards (passenger side, phone size, web height). Phone (555) 000-0000 placeholder. | 5-day auto clear",
       "done_at": "2026-10-29T14:46:38+07:00",
       "cleared_at": "2026-11-04T04:01:11+07:00"
     },
@@ -9828,7 +9867,7 @@
       "status": "done",
       "requested_at": "2026-10-29T13:42:00+07:00",
       "added": "2026-10-29T13:51:36+07:00",
-      "note": "Round two of Smart Upkeep Tech Apparel (Machan swiped Oct 29 2026) \u2014 seasonal outfit sets: hot, rainy, cool; 2-3 outfits per season. | 5-day auto clear",
+      "note": "Round two of Smart Upkeep Tech Apparel (Machan swiped Oct 29 2026) — seasonal outfit sets: hot, rainy, cool; 2-3 outfits per season. | 5-day auto clear",
       "done_at": "2026-10-29T14:39:22+07:00",
       "cleared_at": "2026-11-04T04:01:11+07:00"
     },
@@ -9842,7 +9881,7 @@
       "status": "done",
       "requested_at": "2026-10-29T12:52:00+07:00",
       "added": "2026-10-29T13:01:13+07:00",
-      "note": "Machan via UpKeep Develop Oct 29 2026 \u2014 finalize Smart Upkeep van wrap/livery (2024 Transit medium roof, ladder rack). Phone (555) 000-0000 placeholder. | 5-day auto clear",
+      "note": "Machan via UpKeep Develop Oct 29 2026 — finalize Smart Upkeep van wrap/livery (2024 Transit medium roof, ladder rack). Phone (555) 000-0000 placeholder. | 5-day auto clear",
       "done_at": "2026-10-29T13:27:59+07:00",
       "cleared_at": "2026-11-04T04:01:11+07:00"
     },
@@ -9856,7 +9895,7 @@
       "status": "done",
       "requested_at": "2026-10-29T12:52:00+07:00",
       "added": "2026-10-29T12:59:58+07:00",
-      "note": "Machan via UpKeep Develop Oct 29 2026 \u2014 finalize Smart Upkeep technician apparel | 5-day auto clear",
+      "note": "Machan via UpKeep Develop Oct 29 2026 — finalize Smart Upkeep technician apparel | 5-day auto clear",
       "done_at": "2026-10-29T13:31:04+07:00",
       "cleared_at": "2026-11-04T04:01:11+07:00"
     },
@@ -11248,7 +11287,7 @@
     },
     {
       "id": "shop-a-la-carte-scroll-deck",
-      "name": "Shop \u00c0 La Carte Scroll",
+      "name": "Shop À La Carte Scroll",
       "url": "https://webermanapps.github.io/branding-djqmb410/decks/shop-a-la-carte-scroll-deck/",
       "total": 3,
       "answered": 2,
@@ -11416,7 +11455,7 @@
     },
     {
       "id": "a-la-carte-warm-look-deck",
-      "name": "\u00c0 La Carte Warm Look Deck",
+      "name": "À La Carte Warm Look Deck",
       "url": "https://webermanapps.github.io/branding-djqmb410/decks/a-la-carte-warm-look-deck/",
       "total": 6,
       "answered": 5,
@@ -12032,15 +12071,15 @@
     },
     {
       "id": "a-la-carte-look-deck",
-      "name": "\u00c0 La Carte Look Deck",
+      "name": "À La Carte Look Deck",
       "url": "https://webermanapps.github.io/branding-djqmb410/decks/a-la-carte-look-deck/",
       "status": "retired",
       "retired_at": "2026-11-13T21:01:35+07:00",
-      "note": "Replaced by \u00c0 La Carte Warm Look Deck per Machan 8:43 PM (too green)"
+      "note": "Replaced by À La Carte Warm Look Deck per Machan 8:43 PM (too green)"
     },
     {
       "id": "a-la-carte-rich-look-deck",
-      "name": "\u00c0 La Carte Rich Look Deck",
+      "name": "À La Carte Rich Look Deck",
       "url": "https://webermanapps.github.io/branding-djqmb410/decks/a-la-carte-rich-look-deck/",
       "total": 4,
       "answered": 0,
@@ -12048,7 +12087,7 @@
       "status": "retired",
       "requested_at": "2026-11-13T19:39:00+07:00",
       "added": "2026-11-13T19:54:36+07:00",
-      "note": "Replaced by \u00c0 La Carte Warm Look Deck; Rich used green icons/price pills, Machan rejected the green look 8:43 PM",
+      "note": "Replaced by À La Carte Warm Look Deck; Rich used green icons/price pills, Machan rejected the green look 8:43 PM",
       "collapsible": true,
       "collapsed": true,
       "pinned": false,
@@ -12057,7 +12096,7 @@
       "blurb": "4 cards, ready now, with Notes",
       "removed_at": "2026-11-13T21:09:25+07:00",
       "removed_from": "requested",
-      "removed_by": "Swatch (retire \u00c0 La Carte Rich Look Deck; replaced by \u00c0 La Carte Warm Look Deck)",
+      "removed_by": "Swatch (retire À La Carte Rich Look Deck; replaced by À La Carte Warm Look Deck)",
       "archived": true,
       "archive_note": "Deck files kept under decks/a-la-carte-rich-look-deck/ so it can be restored",
       "board": "branding-djqmb410#picks",
@@ -12073,7 +12112,7 @@
       "status": "retired",
       "requested_at": "2026-11-14T09:44:00+07:00",
       "added": "2026-11-14T09:57:34+07:00",
-      "note": "Replaced by Home FAQ Section Look Deck per Machan 10:17 AM (\u201cthe design is supposed to be carousel by section, not question\u201d)",
+      "note": "Replaced by Home FAQ Section Look Deck per Machan 10:17 AM (“the design is supposed to be carousel by section, not question”)",
       "collapsible": true,
       "collapsed": true,
       "pinned": false,
@@ -12097,7 +12136,7 @@
       "status": "retired",
       "requested_at": "2026-11-12T22:30:00+07:00",
       "added": "2026-11-13T00:27:19+07:00",
-      "note": "Replaced by Home Share Graphic Deck per Machan 3:10 PM ICT (\u201ci don't want to use a real image of a house\u201d / \u201cit should be graphics only for share\u201d / \u201credo deck please\u201d)",
+      "note": "Replaced by Home Share Graphic Deck per Machan 3:10 PM ICT (“i don't want to use a real image of a house” / “it should be graphics only for share” / “redo deck please”)",
       "collapsible": true,
       "collapsed": true,
       "pinned": false,
