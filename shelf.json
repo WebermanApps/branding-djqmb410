@@ -2,6 +2,25 @@
   "agent": "branding",
   "decks": [
     {
+      "id": "smart-upkeep-new-logo-options-deck",
+      "name": "Smart Upkeep New Logo Options",
+      "url": "https://webermanapps.github.io/branding-djqmb410/decks/smart-upkeep-new-logo-options-deck/",
+      "total": 10,
+      "answered": 0,
+      "tag": "Max's Picks",
+      "status": "open",
+      "added": "2026-12-23T12:47:48+07:00",
+      "requested_at": "2026-12-23T12:47:48+07:00",
+      "note": "10 new logo cards built from the logos Machan and his partner shared. Most vary the polished roof mark with SU instead of UP (rounded letters, SU house, color swap, badge, side-by-side and stacked lockups with Smart Upkeep); three bring in the partner's smiling badge, arch doorway and S-house ideas. Each card shows the logo large, at small sizes and on a hoodie back, with Like, Love, Pass, Machan Decides and Notes.",
+      "pinned": true,
+      "new": true,
+      "blurb": "10 cards, ready now, with Notes",
+      "agent": "branding",
+      "made": "2026-12-23",
+      "collapsible": true,
+      "collapsed": true
+    },
+    {
       "id": "prop-board-improvement-deck",
       "name": "Prop Board Polish & UX",
       "url": "https://webermanapps.github.io/branding-djqmb410/decks/prop-board-improvement-deck/",
@@ -21,7 +40,7 @@
       "collapsed": true
     }
   ],
-  "updated": "2026-12-22T13:13:50+07:00",
+  "updated": "2026-12-23T12:47:48+07:00",
   "done": [
     {
       "id": "welcome-box-branded-items-deck",
@@ -3439,6 +3458,25 @@
   "queued": [],
   "queued_note": "Held back by the 5-deck cap (pinned + decks <= 5). Requested decks never count toward the cap and never show in the header shelf.",
   "requested": [
+    {
+      "id": "smart-upkeep-new-logo-options-deck",
+      "name": "Smart Upkeep New Logo Options",
+      "url": "https://webermanapps.github.io/branding-djqmb410/decks/smart-upkeep-new-logo-options-deck/",
+      "total": 10,
+      "answered": 0,
+      "tag": "Max's Picks",
+      "status": "open",
+      "added": "2026-12-23T12:47:48+07:00",
+      "requested_at": "2026-12-23T12:47:48+07:00",
+      "note": "10 new logo cards built from the logos Machan and his partner shared. Most vary the polished roof mark with SU instead of UP (rounded letters, SU house, color swap, badge, side-by-side and stacked lockups with Smart Upkeep); three bring in the partner's smiling badge, arch doorway and S-house ideas. Each card shows the logo large, at small sizes and on a hoodie back, with Like, Love, Pass, Machan Decides and Notes.",
+      "pinned": true,
+      "new": true,
+      "blurb": "10 cards, ready now, with Notes",
+      "agent": "branding",
+      "made": "2026-12-23",
+      "collapsible": true,
+      "collapsed": true
+    },
     {
       "id": "prop-board-improvement-deck",
       "name": "Prop Board Polish & UX",
