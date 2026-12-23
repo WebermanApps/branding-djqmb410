@@ -2,6 +2,25 @@
   "agent": "branding",
   "decks": [
     {
+      "id": "folio-category-review-deck",
+      "name": "Folio Category Review Look & Function",
+      "url": "https://webermanapps.github.io/branding-djqmb410/decks/folio-category-review-deck/",
+      "total": 14,
+      "answered": 0,
+      "tag": "Max's Picks",
+      "status": "open",
+      "added": "2026-12-23T13:28:53+07:00",
+      "requested_at": "2026-12-23T13:28:53+07:00",
+      "note": "14 cards of look and function options for the Folio transaction category review: overall layout, approve and change controls, confidence display, grouped repeat charges and the Show charges fold-down (closed and open, with a short open/close clip), batch progress, Previous/Next 10, Approve All, rule-learned feedback, Send Approvals To Folio, answered-merchant look, needs-your-call merchants, month view and overall direction. Example screens only, amounts hidden. Each card has Machan Decides and Notes.",
+      "pinned": true,
+      "new": true,
+      "blurb": "14 cards, ready now, with Notes",
+      "agent": "branding",
+      "made": "2026-12-23",
+      "collapsible": true,
+      "collapsed": true
+    },
+    {
       "id": "smart-upkeep-new-logo-options-deck",
       "name": "Smart Upkeep New Logo Options",
       "url": "https://webermanapps.github.io/branding-djqmb410/decks/smart-upkeep-new-logo-options-deck/",
@@ -3458,6 +3477,25 @@
   "queued": [],
   "queued_note": "Held back by the 5-deck cap (pinned + decks <= 5). Requested decks never count toward the cap and never show in the header shelf.",
   "requested": [
+    {
+      "id": "folio-category-review-deck",
+      "name": "Folio Category Review Look & Function",
+      "url": "https://webermanapps.github.io/branding-djqmb410/decks/folio-category-review-deck/",
+      "total": 14,
+      "answered": 0,
+      "tag": "Max's Picks",
+      "status": "open",
+      "added": "2026-12-23T13:28:53+07:00",
+      "requested_at": "2026-12-23T13:28:53+07:00",
+      "note": "14 cards of look and function options for the Folio transaction category review: overall layout, approve and change controls, confidence display, grouped repeat charges and the Show charges fold-down (closed and open, with a short open/close clip), batch progress, Previous/Next 10, Approve All, rule-learned feedback, Send Approvals To Folio, answered-merchant look, needs-your-call merchants, month view and overall direction. Example screens only, amounts hidden. Each card has Machan Decides and Notes.",
+      "pinned": true,
+      "new": true,
+      "blurb": "14 cards, ready now, with Notes",
+      "agent": "branding",
+      "made": "2026-12-23",
+      "collapsible": true,
+      "collapsed": true
+    },
     {
       "id": "smart-upkeep-new-logo-options-deck",
       "name": "Smart Upkeep New Logo Options",
