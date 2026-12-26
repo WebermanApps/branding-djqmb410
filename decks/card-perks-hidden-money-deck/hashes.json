@@ -1,0 +1,112 @@
+{
+  "a1": {
+    "A": {
+      "label": "Card Offer Auto-Enroller",
+      "sha12": "e7f20e89e290"
+    },
+    "B": {
+      "label": "Card Offer Auto-Enroller (captioned gate copy)",
+      "sha12": "2cd5444809d9"
+    }
+  },
+  "a2": {
+    "A": {
+      "label": "Unused Card Credits Watch",
+      "sha12": "984a895b95da"
+    },
+    "B": {
+      "label": "Unused Card Credits Watch (captioned gate copy)",
+      "sha12": "45eaea1f9546"
+    }
+  },
+  "a3": {
+    "A": {
+      "label": "Forgotten Subscription Sweep",
+      "sha12": "e33154f5be83"
+    },
+    "B": {
+      "label": "Forgotten Subscription Sweep (captioned gate copy)",
+      "sha12": "35c74067a5ef"
+    }
+  },
+  "a4": {
+    "A": {
+      "label": "Free-Trial Cancel Guard",
+      "sha12": "57095aa784a0"
+    },
+    "B": {
+      "label": "Free-Trial Cancel Guard (captioned gate copy)",
+      "sha12": "125013bbc00b"
+    }
+  },
+  "a5": {
+    "A": {
+      "label": "Bill Negotiator",
+      "sha12": "f284c09b8fcc"
+    },
+    "B": {
+      "label": "Bill Negotiator (captioned gate copy)",
+      "sha12": "5280afe4a246"
+    }
+  },
+  "a6": {
+    "A": {
+      "label": "Unclaimed Money Finder",
+      "sha12": "8e331d6c6046"
+    },
+    "B": {
+      "label": "Unclaimed Money Finder (captioned gate copy)",
+      "sha12": "f3575b22b1cf"
+    }
+  },
+  "a7": {
+    "A": {
+      "label": "Settlement Claim Matcher",
+      "sha12": "aff607ca88ae"
+    },
+    "B": {
+      "label": "Settlement Claim Matcher (captioned gate copy)",
+      "sha12": "b6cb0c133ca7"
+    }
+  },
+  "a8": {
+    "A": {
+      "label": "Fee Waiver Asker",
+      "sha12": "cdde2f796094"
+    },
+    "B": {
+      "label": "Fee Waiver Asker (captioned gate copy)",
+      "sha12": "5b1bdf0b6a82"
+    }
+  },
+  "a9": {
+    "A": {
+      "label": "Insurance Renewal Shopper",
+      "sha12": "f25d8af5d4ad"
+    },
+    "B": {
+      "label": "Insurance Renewal Shopper (captioned gate copy)",
+      "sha12": "a7adfcbec367"
+    }
+  },
+  "a10": {
+    "A": {
+      "label": "Medical Bill Checker",
+      "sha12": "8c64bb83ebc6"
+    },
+    "B": {
+      "label": "Medical Bill Checker (captioned gate copy)",
+      "sha12": "b182712b6e47"
+    }
+  },
+  "note": {
+    "A": {
+      "label": "A Note On Card Logins",
+      "sha12": "cd4040b3c7ac"
+    },
+    "B": {
+      "label": "A Note On Card Logins (captioned gate copy)",
+      "sha12": "8fee2b744f2f"
+    }
+  }
+}

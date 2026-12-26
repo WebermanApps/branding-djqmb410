@@ -1,0 +1,92 @@
+{
+  "c1": {
+    "A": {
+      "label": "Property Tax Appeal Helper",
+      "sha12": "43737722565c"
+    },
+    "B": {
+      "label": "Property Tax Appeal Helper (captioned gate copy)",
+      "sha12": "73b0a26b6d8d"
+    }
+  },
+  "c2": {
+    "A": {
+      "label": "Permit Status Watcher",
+      "sha12": "2a3bdc239cfa"
+    },
+    "B": {
+      "label": "Permit Status Watcher (captioned gate copy)",
+      "sha12": "5a187e443c2d"
+    }
+  },
+  "c3": {
+    "A": {
+      "label": "Supplier Price Comparer",
+      "sha12": "0e39819ed04f"
+    },
+    "B": {
+      "label": "Supplier Price Comparer (captioned gate copy)",
+      "sha12": "d8cadc4228ee"
+    }
+  },
+  "c4": {
+    "A": {
+      "label": "Repair Quote Negotiator",
+      "sha12": "5c50ff27d38d"
+    },
+    "B": {
+      "label": "Repair Quote Negotiator (captioned gate copy)",
+      "sha12": "3b1147ffaa21"
+    }
+  },
+  "c5": {
+    "A": {
+      "label": "Competitor Review Watch",
+      "sha12": "139cc1a1cd7a"
+    },
+    "B": {
+      "label": "Competitor Review Watch (captioned gate copy)",
+      "sha12": "3f873f45521c"
+    }
+  },
+  "c6": {
+    "A": {
+      "label": "Warranty & Recall Guardian",
+      "sha12": "ec4655ad20b3"
+    },
+    "B": {
+      "label": "Warranty & Recall Guardian (captioned gate copy)",
+      "sha12": "34423d6575fb"
+    }
+  },
+  "c7": {
+    "A": {
+      "label": "Return Refund Tracker",
+      "sha12": "3e4c945cac94"
+    },
+    "B": {
+      "label": "Return Refund Tracker (captioned gate copy)",
+      "sha12": "dc2a87680d5a"
+    }
+  },
+  "c8": {
+    "A": {
+      "label": "Smart Purchase Checker",
+      "sha12": "e9358a03e1bd"
+    },
+    "B": {
+      "label": "Smart Purchase Checker (captioned gate copy)",
+      "sha12": "1359f7439770"
+    }
+  },
+  "c9": {
+    "A": {
+      "label": "Utility Spike Watch",
+      "sha12": "4506dc3de52c"
+    },
+    "B": {
+      "label": "Utility Spike Watch (captioned gate copy)",
+      "sha12": "1172e93fb1e8"
+    }
+  }
+}

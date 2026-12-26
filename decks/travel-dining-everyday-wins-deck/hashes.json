@@ -1,0 +1,92 @@
+{
+  "b1": {
+    "A": {
+      "label": "Flight Fare-Drop Watch",
+      "sha12": "aecd3580650c"
+    },
+    "B": {
+      "label": "Flight Fare-Drop Watch (captioned gate copy)",
+      "sha12": "0cb2a9ced29f"
+    }
+  },
+  "b2": {
+    "A": {
+      "label": "Hotel Rebook Watch",
+      "sha12": "99be53272307"
+    },
+    "B": {
+      "label": "Hotel Rebook Watch (captioned gate copy)",
+      "sha12": "3050e2790130"
+    }
+  },
+  "b3": {
+    "A": {
+      "label": "Award Seat Watcher",
+      "sha12": "304695e947ac"
+    },
+    "B": {
+      "label": "Award Seat Watcher (captioned gate copy)",
+      "sha12": "044fbdc3cf9d"
+    }
+  },
+  "b4": {
+    "A": {
+      "label": "Delay Compensation Claims",
+      "sha12": "06732a287f00"
+    },
+    "B": {
+      "label": "Delay Compensation Claims (captioned gate copy)",
+      "sha12": "e46d2e44f6f7"
+    }
+  },
+  "b5": {
+    "A": {
+      "label": "Trip Timeline Checker",
+      "sha12": "1fd683c31fd3"
+    },
+    "B": {
+      "label": "Trip Timeline Checker (captioned gate copy)",
+      "sha12": "4c714da8a9f4"
+    }
+  },
+  "b6": {
+    "A": {
+      "label": "Unused Travel Credit Finder",
+      "sha12": "5495e45ac892"
+    },
+    "B": {
+      "label": "Unused Travel Credit Finder (captioned gate copy)",
+      "sha12": "86bd4758ed5a"
+    }
+  },
+  "b7": {
+    "A": {
+      "label": "Court & Tee-Time Watch",
+      "sha12": "69fabf7c3c88"
+    },
+    "B": {
+      "label": "Court & Tee-Time Watch (captioned gate copy)",
+      "sha12": "e1d02345318a"
+    }
+  },
+  "b8": {
+    "A": {
+      "label": "Delivery Slot Catcher",
+      "sha12": "bd4f0c174981"
+    },
+    "B": {
+      "label": "Delivery Slot Catcher (captioned gate copy)",
+      "sha12": "da0a1edc3465"
+    }
+  },
+  "b9": {
+    "A": {
+      "label": "Data Broker Scrub",
+      "sha12": "c0d50bafe8e9"
+    },
+    "B": {
+      "label": "Data Broker Scrub (captioned gate copy)",
+      "sha12": "f2cef7dc1c26"
+    }
+  }
+}
