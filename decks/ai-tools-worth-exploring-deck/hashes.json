@@ -1,0 +1,102 @@
+{
+  "t1": {
+    "A": {
+      "label": "Vidova Raw-Footage Auto-Cut",
+      "sha12": "23b846490e02"
+    },
+    "B": {
+      "label": "Vidova Raw-Footage Auto-Cut (captioned gate copy)",
+      "sha12": "cf814eed0738"
+    }
+  },
+  "t2": {
+    "A": {
+      "label": "Submagic Shorts Captions & Pacing",
+      "sha12": "5e9a1c841369"
+    },
+    "B": {
+      "label": "Submagic Shorts Captions & Pacing (captioned gate copy)",
+      "sha12": "884a83196637"
+    }
+  },
+  "t3": {
+    "A": {
+      "label": "OpusClip Long-to-Short Clipping",
+      "sha12": "713db7c14db6"
+    },
+    "B": {
+      "label": "OpusClip Long-to-Short Clipping (captioned gate copy)",
+      "sha12": "508ae419bb44"
+    }
+  },
+  "t4": {
+    "A": {
+      "label": "Blotato Agent Content & Auto-Upload",
+      "sha12": "ee0ffb261e72"
+    },
+    "B": {
+      "label": "Blotato Agent Content & Auto-Upload (captioned gate copy)",
+      "sha12": "09d1cc22431f"
+    }
+  },
+  "t5": {
+    "A": {
+      "label": "Remotion Code-Made Animations",
+      "sha12": "44172173bb15"
+    },
+    "B": {
+      "label": "Remotion Code-Made Animations (captioned gate copy)",
+      "sha12": "529f5d1d2736"
+    }
+  },
+  "t6": {
+    "A": {
+      "label": "Kling AI Generative Transitions",
+      "sha12": "64f7b17b4530"
+    },
+    "B": {
+      "label": "Kling AI Generative Transitions (captioned gate copy)",
+      "sha12": "d3d05cd17420"
+    }
+  },
+  "t7": {
+    "A": {
+      "label": "Runway Cinematic Video & VFX",
+      "sha12": "9b4bb828848d"
+    },
+    "B": {
+      "label": "Runway Cinematic Video & VFX (captioned gate copy)",
+      "sha12": "44d41d105489"
+    }
+  },
+  "t8": {
+    "A": {
+      "label": "Retell AI & Vapi Phone Agents",
+      "sha12": "0a6986d0683a"
+    },
+    "B": {
+      "label": "Retell AI & Vapi Phone Agents (captioned gate copy)",
+      "sha12": "25af2c265d07"
+    }
+  },
+  "t9": {
+    "A": {
+      "label": "Firecrawl Web Scraping for Agents",
+      "sha12": "5aae15f22901"
+    },
+    "B": {
+      "label": "Firecrawl Web Scraping for Agents (captioned gate copy)",
+      "sha12": "9fc8a185a35d"
+    }
+  },
+  "t10": {
+    "A": {
+      "label": "Clay Lead Enrichment & Outbound",
+      "sha12": "3a8edaaabbf6"
+    },
+    "B": {
+      "label": "Clay Lead Enrichment & Outbound (captioned gate copy)",
+      "sha12": "4f61eb98d56a"
+    }
+  }
+}

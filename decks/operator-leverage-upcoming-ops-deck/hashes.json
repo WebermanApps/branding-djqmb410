@@ -1,0 +1,82 @@
+{
+  "o1": {
+    "A": {
+      "label": "Chief of Staff Leadership Bot Team",
+      "sha12": "e1cfed06db6f"
+    },
+    "B": {
+      "label": "Chief of Staff Leadership Bot Team (captioned gate copy)",
+      "sha12": "153c8f67ebd4"
+    }
+  },
+  "o2": {
+    "A": {
+      "label": "Order-to-Cash Billing Bot Team",
+      "sha12": "f290232daeb6"
+    },
+    "B": {
+      "label": "Order-to-Cash Billing Bot Team (captioned gate copy)",
+      "sha12": "863c8236cc98"
+    }
+  },
+  "o3": {
+    "A": {
+      "label": "24/7 Bot-to-Bot Service Intake",
+      "sha12": "9abd4767ffc3"
+    },
+    "B": {
+      "label": "24/7 Bot-to-Bot Service Intake (captioned gate copy)",
+      "sha12": "b1851cce24e1"
+    }
+  },
+  "o4": {
+    "A": {
+      "label": "Zero-Inbox Executive Triage",
+      "sha12": "5f344849ee29"
+    },
+    "B": {
+      "label": "Zero-Inbox Executive Triage (captioned gate copy)",
+      "sha12": "0843e779ebbe"
+    }
+  },
+  "o5": {
+    "A": {
+      "label": "Launch & Multi-Vendor Ops Orchestrator",
+      "sha12": "942c70739727"
+    },
+    "B": {
+      "label": "Launch & Multi-Vendor Ops Orchestrator (captioned gate copy)",
+      "sha12": "83663f3f5b06"
+    }
+  },
+  "o6": {
+    "A": {
+      "label": "FFmpeg Shorts Editor With QA Gate",
+      "sha12": "e6db4fcf329c"
+    },
+    "B": {
+      "label": "FFmpeg Shorts Editor With QA Gate (captioned gate copy)",
+      "sha12": "6663009e4a35"
+    }
+  },
+  "o7": {
+    "A": {
+      "label": "Storyboard-to-Upload Shorts Pipeline",
+      "sha12": "6d79667eb5be"
+    },
+    "B": {
+      "label": "Storyboard-to-Upload Shorts Pipeline (captioned gate copy)",
+      "sha12": "0ebe6e5add33"
+    }
+  },
+  "o8": {
+    "A": {
+      "label": "Clip Factory & Trend Radar",
+      "sha12": "54752732273b"
+    },
+    "B": {
+      "label": "Clip Factory & Trend Radar (captioned gate copy)",
+      "sha12": "c97fa48c8dce"
+    }
+  }
+}

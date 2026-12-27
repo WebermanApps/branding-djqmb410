@@ -1,0 +1,82 @@
+{
+  "r1": {
+    "A": {
+      "label": "5-Minute Speed-to-Lead Closer",
+      "sha12": "1423da44b8b9"
+    },
+    "B": {
+      "label": "5-Minute Speed-to-Lead Closer (captioned gate copy)",
+      "sha12": "943d2620e11b"
+    }
+  },
+  "r2": {
+    "A": {
+      "label": "Custom Pitch & Lost-Lead Reviver",
+      "sha12": "d62ce65c805a"
+    },
+    "B": {
+      "label": "Custom Pitch & Lost-Lead Reviver (captioned gate copy)",
+      "sha12": "6bd30d91b08a"
+    }
+  },
+  "r3": {
+    "A": {
+      "label": "3-Bot Outbound Sales Engine",
+      "sha12": "d482c77965d7"
+    },
+    "B": {
+      "label": "3-Bot Outbound Sales Engine (captioned gate copy)",
+      "sha12": "a6777e2ccb89"
+    }
+  },
+  "r4": {
+    "A": {
+      "label": "One Closer, Bot Sales Org",
+      "sha12": "000971440837"
+    },
+    "B": {
+      "label": "One Closer, Bot Sales Org (captioned gate copy)",
+      "sha12": "15e5e2f0fd98"
+    }
+  },
+  "r5": {
+    "A": {
+      "label": "Slow-Season Revenue Miner",
+      "sha12": "43b1bae2c6dc"
+    },
+    "B": {
+      "label": "Slow-Season Revenue Miner (captioned gate copy)",
+      "sha12": "b9b86df08f3c"
+    }
+  },
+  "r6": {
+    "A": {
+      "label": "Homeowner Equity & Reverse Prospecting",
+      "sha12": "b2204705b4b7"
+    },
+    "B": {
+      "label": "Homeowner Equity & Reverse Prospecting (captioned gate copy)",
+      "sha12": "07cab58a63bd"
+    }
+  },
+  "r7": {
+    "A": {
+      "label": "Sales Playbook & Morning Prep",
+      "sha12": "aa4c7e2e425f"
+    },
+    "B": {
+      "label": "Sales Playbook & Morning Prep (captioned gate copy)",
+      "sha12": "5c5b555d0eba"
+    }
+  },
+  "r8": {
+    "A": {
+      "label": "Tax & Opportunity Zone Auditor",
+      "sha12": "16f3107b06d8"
+    },
+    "B": {
+      "label": "Tax & Opportunity Zone Auditor (captioned gate copy)",
+      "sha12": "88ac272d31e7"
+    }
+  }
+}

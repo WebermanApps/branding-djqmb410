@@ -1,0 +1,82 @@
+{
+  "m1": {
+    "A": {
+      "label": "Local SMB Grok Bot Agency",
+      "sha12": "73a0593cad64"
+    },
+    "B": {
+      "label": "Local SMB Grok Bot Agency (captioned gate copy)",
+      "sha12": "8624eb99192c"
+    }
+  },
+  "m2": {
+    "A": {
+      "label": "Rank-and-Rent Lead Websites",
+      "sha12": "92e40dcab8c9"
+    },
+    "B": {
+      "label": "Rank-and-Rent Lead Websites (captioned gate copy)",
+      "sha12": "3300590d1a3d"
+    }
+  },
+  "m3": {
+    "A": {
+      "label": "59-Minute Nationwide Niche Directories",
+      "sha12": "775deac70e41"
+    },
+    "B": {
+      "label": "59-Minute Nationwide Niche Directories (captioned gate copy)",
+      "sha12": "2b7c8ef1e139"
+    }
+  },
+  "m4": {
+    "A": {
+      "label": "End-to-End Agent-Run Micro-Businesses",
+      "sha12": "31bbad4fd5c7"
+    },
+    "B": {
+      "label": "End-to-End Agent-Run Micro-Businesses (captioned gate copy)",
+      "sha12": "d617060624dd"
+    }
+  },
+  "m5": {
+    "A": {
+      "label": "Turnkey Shorts Studio for Trades",
+      "sha12": "9709c16bb694"
+    },
+    "B": {
+      "label": "Turnkey Shorts Studio for Trades (captioned gate copy)",
+      "sha12": "6c89b1d5e2e6"
+    }
+  },
+  "m6": {
+    "A": {
+      "label": "Legacy-SaaS Replacement Micro-Apps",
+      "sha12": "1ba5c9185f21"
+    },
+    "B": {
+      "label": "Legacy-SaaS Replacement Micro-Apps (captioned gate copy)",
+      "sha12": "57126a0d1b6e"
+    }
+  },
+  "m7": {
+    "A": {
+      "label": "Second Brain & Playbook Products",
+      "sha12": "527713f4a51b"
+    },
+    "B": {
+      "label": "Second Brain & Playbook Products (captioned gate copy)",
+      "sha12": "f2f30eb9eefa"
+    }
+  },
+  "m8": {
+    "A": {
+      "label": "AI Voice Receptionist Reseller",
+      "sha12": "e43311317c1f"
+    },
+    "B": {
+      "label": "AI Voice Receptionist Reseller (captioned gate copy)",
+      "sha12": "22a7ca0e4ae8"
+    }
+  }
+}
