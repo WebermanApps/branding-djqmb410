@@ -2,6 +2,25 @@
  "agent": "branding",
  "decks": [
   {
+   "id": "yahoo-sender-cleanup-deck",
+   "name": "Yahoo Sender Cleanup",
+   "url": "https://webermanapps.github.io/branding-djqmb410/decks/yahoo-sender-cleanup-deck/",
+   "total": 10,
+   "answered": 0,
+   "tag": "Max's Picks",
+   "status": "open",
+   "added": "2026-12-29T15:07:27+07:00",
+   "requested_at": "2026-12-29T15:07:27+07:00",
+   "note": "10 sender cards for Personal Yahoo. Choose Keep or Delete for each sender, with Machan Decides and Notes.",
+   "pinned": true,
+   "new": true,
+   "blurb": "10 sender cards, ready now, with Notes",
+   "agent": "branding",
+   "made": "2026-12-29",
+   "collapsible": true,
+   "collapsed": true
+  },
+  {
    "id": "revenue-deal-flow-deck",
    "name": "Revenue & Deal Flow",
    "url": "https://webermanapps.github.io/branding-djqmb410/decks/revenue-deal-flow-deck/",
@@ -3553,6 +3572,25 @@
  "queued": [],
  "queued_note": "Held back by the 5-deck cap (pinned + decks <= 5). Requested decks never count toward the cap and never show in the header shelf.",
  "requested": [
+  {
+   "id": "yahoo-sender-cleanup-deck",
+   "name": "Yahoo Sender Cleanup",
+   "url": "https://webermanapps.github.io/branding-djqmb410/decks/yahoo-sender-cleanup-deck/",
+   "total": 10,
+   "answered": 0,
+   "tag": "Max's Picks",
+   "status": "open",
+   "added": "2026-12-29T15:07:27+07:00",
+   "requested_at": "2026-12-29T15:07:27+07:00",
+   "note": "10 sender cards for Personal Yahoo. Choose Keep or Delete for each sender, with Machan Decides and Notes.",
+   "pinned": true,
+   "new": true,
+   "blurb": "10 sender cards, ready now, with Notes",
+   "agent": "branding",
+   "made": "2026-12-29",
+   "collapsible": true,
+   "collapsed": true
+  },
   {
    "id": "revenue-deal-flow-deck",
    "name": "Revenue & Deal Flow",

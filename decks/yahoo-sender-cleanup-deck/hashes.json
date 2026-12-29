@@ -1,0 +1,102 @@
+{
+  "trustage": {
+    "A": {
+      "label": "TruStage",
+      "sha12": "515e45d529fe"
+    },
+    "B": {
+      "label": "TruStage (captioned gate copy)",
+      "sha12": "7a995417b3b8"
+    }
+  },
+  "wentworth-real-estate": {
+    "A": {
+      "label": "Wentworth Real Estate",
+      "sha12": "b6a16c714084"
+    },
+    "B": {
+      "label": "Wentworth Real Estate (captioned gate copy)",
+      "sha12": "a3dadb867baf"
+    }
+  },
+  "wix-upgrade-promos": {
+    "A": {
+      "label": "Wix upgrade promos",
+      "sha12": "07911c1342e9"
+    },
+    "B": {
+      "label": "Wix upgrade promos (captioned gate copy)",
+      "sha12": "da082422655a"
+    }
+  },
+  "professional-builder": {
+    "A": {
+      "label": "The Professional Builder",
+      "sha12": "12cf0dd345e4"
+    },
+    "B": {
+      "label": "The Professional Builder (captioned gate copy)",
+      "sha12": "59113918130d"
+    }
+  },
+  "decorative-films": {
+    "A": {
+      "label": "Decorative Films",
+      "sha12": "9bbfee5d95b3"
+    },
+    "B": {
+      "label": "Decorative Films (captioned gate copy)",
+      "sha12": "e88ee4407b0f"
+    }
+  },
+  "bold-fact": {
+    "A": {
+      "label": "Bold Fact",
+      "sha12": "0ac65bf5c348"
+    },
+    "B": {
+      "label": "Bold Fact (captioned gate copy)",
+      "sha12": "611c2e815474"
+    }
+  },
+  "preferred-hotels-summit": {
+    "A": {
+      "label": "Preferred Hotels + Summit Resort Group",
+      "sha12": "491ab4c34a74"
+    },
+    "B": {
+      "label": "Preferred Hotels + Summit Resort Group (captioned gate copy)",
+      "sha12": "f1768a1661ce"
+    }
+  },
+  "detroit-event-company": {
+    "A": {
+      "label": "Detroit Event Company",
+      "sha12": "42b4d14ffb7c"
+    },
+    "B": {
+      "label": "Detroit Event Company (captioned gate copy)",
+      "sha12": "2ea0329f041f"
+    }
+  },
+  "jog-and-joy-news": {
+    "A": {
+      "label": "JOG&JOY News",
+      "sha12": "4dd28abbdce6"
+    },
+    "B": {
+      "label": "JOG&JOY News (captioned gate copy)",
+      "sha12": "e79ca0dae5b6"
+    }
+  },
+  "honestobject": {
+    "A": {
+      "label": "honestobject.com",
+      "sha12": "3edf25d8391f"
+    },
+    "B": {
+      "label": "honestobject.com (captioned gate copy)",
+      "sha12": "140b0b9f4ffd"
+    }
+  }
+}
